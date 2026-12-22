@@ -9,6 +9,10 @@ import Screens from '@/components/home/Screens.astro';
 import LanguageList from '@/components/LanguageList.astro';
 import release from '@/data/release.json';
 import { storeBadge } from '@/lib/badges';
+import { countParts } from '@/i18n/counts';
+import { gregorianShort } from '@/lib/format';
+import statsData from '@/data/stats.json';
+import type { PublishedStats } from '../../scripts/fetch-stats';
 import homeJsonLd from '@/data/jsonld/home';
 import { siteLocale, useTranslations, useTranslatedPath } from '@/i18n/utils';
 
@@ -27,6 +31,12 @@ const access = (['motion', 'contrast', 'web'] as const).map((k) => ({
   name: t(`home.access.${k}`),
   note: t(`home.access.${k}.note`),
 }));
+
+const catalog = (statsData as PublishedStats).snapshot;
+const counts = catalog && [
+  countParts(lang, 'reciters', catalog.catalog.reciters),
+  countParts(lang, 'audio', catalog.catalog.audioGB),
+];
 
 const stores = [
   { id: 'ios', label: t('dl.ios.cta'), href: release.iosUrl, badge: storeBadge('ios', lang) },
@@ -112,6 +122,28 @@ const stores = [
       tabletAlt={t('home.screens.tablet.alt')}
       locale={lang}
     />
+
+    {
+      catalog && counts && (
+        <section class="nedaa-screen" aria-labelledby="h-count" data-hour="4">
+          <div class="nedaa-feature nedaa-feature--screen home-count">
+            <h2 class="home-count__lines" id="h-count">
+              {counts.map((c, i) => (
+                <span class="home-count__line" data-rise style={`--i:${i}`}>
+                  {c.before}<span class="home-count__n">{c.n}</span>{c.after}
+                </span>
+              ))}
+            </h2>
+            <div class="nedaa-feature__text">
+              <p class="nedaa-feature__explanation" data-rise="fade">
+                {t('home.count.text').replace('{date}', gregorianShort(lang, new Date(catalog.generatedAt)))}
+              </p>
+              <a class="nedaa-link" href={path('/privacy-stance#counters')} data-rise="fade">{t('home.count.link')}</a>
+            </div>
+          </div>
+        </section>
+      )
+    }
 
     <section class="nedaa-screen" id="accessibility" aria-labelledby="h-access" data-hour="4">
       <div class="home-access">
@@ -217,6 +249,34 @@ const stores = [
   /* Each line is its own block, so the browser balances it by itself when it wraps on a phone. */
   .home-headline__line {
     display: block;
+  }
+
+  /* The catalogue reads as one statement, a line per figure, the figure in the accent. */
+  .home-count {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--nedaa-feature-screen-gap);
+  }
+
+  .home-count__lines {
+    margin: 0;
+    color: var(--nedaa-feature-headline-ink);
+    font-size: clamp(2rem, 0.9rem + 5vw, 4.5rem);
+    font-weight: var(--nedaa-feature-headline-weight);
+    line-height: 1.15;
+  }
+
+  .home-count__line {
+    display: block;
+    text-wrap: balance;
+  }
+
+  .home-count__n {
+    color: var(--nedaa-link-ink-accent);
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  :global([dir='rtl']) .home-count__lines {
+    line-height: 1.35;
   }
 
   /* The list sits under its heading in one column of the page width. */

@@ -66,6 +66,8 @@ export default {
   "home.screens.alt":
     "Nedaa on a phone, an open foldable and an iPad. On the foldable, the surah list sits beside the player.",
   "home.screens.tablet.alt": "Nedaa on an Android tablet, showing the Umrah guide",
+  "home.count.text": "What the Quran reader holds, counted on {date}.",
+  "home.count.link": "See which recitations people play most",
   "home.access.title": "Heard, enlarged, or kept still.",
   "home.access.text": "Nedaa works with your screen reader and follows Reduce Motion and Reduce Transparency on your phone. The guide lists what it supports and what it does not do yet.",
   "home.access.sr": "Screen readers",

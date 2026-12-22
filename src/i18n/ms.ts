@@ -68,6 +68,8 @@ export default {
   "home.screens.alt":
     "Nedaa pada telefon, telefon boleh lipat yang dibuka dan iPad. Pada telefon boleh lipat, senarai surah berada di sebelah pemain.",
   "home.screens.tablet.alt": "Nedaa pada tablet Android, memaparkan panduan Umrah",
+  "home.count.text": "Kandungan pembaca al-Quran, dikira pada {date}.",
+  "home.count.link": "Lihat bacaan yang paling kerap dimainkan",
   "home.access.title": "Didengar, dibesarkan, atau tanpa gerakan.",
   "home.access.text": "Nedaa berfungsi dengan pembaca skrin anda dan mengikut tetapan Kurangkan Gerakan dan Kurangkan Ketelusan pada telefon anda. Panduannya menyenaraikan apa yang disokong dan apa yang belum.",
   "home.access.sr": "Pembaca skrin",
