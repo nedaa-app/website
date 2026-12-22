@@ -78,7 +78,7 @@ Every page is also served as Markdown: add `index.md` to its URL (for example `h
 - Google Play (Android, GMS): package `dev.nedaa.android`.
 - Huawei AppGallery (Android, HMS): same package, separate `production-hms` build with no Google Mobile Services dependencies.
 - Source: https://github.com/NedaaDevs/nedaa
-- Translation: https://crowdin.com/project/nedaa-v2 (English, Arabic, Malay, Urdu currently shipped; RTL-first design).
+- Translation: https://translate.nedaa.app (English, Arabic, Malay, Urdu currently shipped; RTL-first design).
 - Support: support@nedaa.app
 
 ## Optional
