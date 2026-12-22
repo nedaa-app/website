@@ -2,8 +2,8 @@
 title: "Quran reader: the Madinah Mushaf, with audio and read-along"
 locale: en
 published: true
-last_updated: 2026-08-25
-description: Nedaa's Quran reader ships three Madinah Mushaf editions from the King Fahd Complex, a reflowable text mode, verse and word-level read-along audio, bookmarks, highlights, similar-verse tools, and a tajweed reference. Free, open source, offline after download.
+last_updated: 2026-12-22
+description: Nedaa's Quran reader shows the Madinah Mushaf from the King Fahd Complex with tajweed colours you can turn on, a text mode you can enlarge, verse and word-level read-along audio, bookmarks, highlights, similar-verse tools, and a tajweed reference. Free, open source, offline after download.
 ---
 
 # Quran reader: the Madinah Mushaf, with audio and read-along
@@ -18,17 +18,13 @@ That narrows the design problem. A Quran app should reproduce the printed page, 
 
 ## What Nedaa's Quran reader includes
 
-### Three Madinah Mushaf editions
+### One Madinah Mushaf, with tajweed colours if you want them
 
-The reader ships three editions of the Madinah Mushaf, produced by the **King Fahd Glorious Qur'an Printing Complex** in Madinah:
+The reader shows the Madinah Mushaf of the **King Fahd Glorious Qur'an Printing Complex** in Madinah, on its standard 604-page layout. Page numbers, juz boundaries, and line positions match the printed copy you already own.
 
-| Edition | In the app | Character |
-| --- | --- | --- |
-| QCF v1 | Madinah Mushaf 1405 | The classic black-and-white Madinah print |
-| QCF v2 | Madinah Mushaf 1420 | Refined letterforms, the everyday standard |
-| QCF v4 | Madinah Mushaf 1439 | Full-colour tajweed for recitation rules |
+Tajweed colours are a switch in the reader's settings. They start off, and you turn them on when you want the recitation rules marked on the page. If you read the colour-coded 1439 edition before version 3, they start on.
 
-All three keep the standard 604-page layout, so page numbers, juz boundaries, and line positions match the printed copy you already own. You pick an edition, download it, and can switch or delete editions later.
+If you upgraded from version 2, the editions you downloaded there (1405, 1420, and 1439) stay in the **Classic reader**, which you can switch to from Quran Settings.
 
 ### What makes the Madinah Mushaf different
 
@@ -36,11 +32,11 @@ Fifteen lines to a page, 604 pages, and every page ends where a verse ends. No v
 
 Pages that end on a full verse are why huffaz memorise from this mushaf rather than another.
 
-### A text mode that skips the edition download
+### A text mode you can enlarge
 
-Alongside the page-image mushaf there is a text mode that renders the Quran as live text, using the Tanzil Uthmani text in the King Fahd Complex's KFGQPC HAFS Uthmanic face. It needs no edition: none of the page images, and none of the space they take. What it does need is the verse text and metadata, which the app fetches once as a small content file and both modes share.
+Text mode shows the Quran as live text: the Tanzil Uthmani text in the King Fahd Complex's UthmanicHafs font. It keeps the same 604 page boundaries as the printed mushaf, with the verses reflowed onto the screen's lines.
 
-Text mode keeps the same 604 page boundaries as the printed mushaf; the verses are reflowed, not re-paginated. Its reading size runs from 20 to 48 points, adjustable with a side-mounted stepper or by pinching the page. This is the mode to use if the printed mushaf's fixed type is too small to read.
+Its size runs from 20 to 48 points, set with a stepper in the reader's settings. Use it when the printed page's fixed type is too small to read. It also works before the Mushaf pages have downloaded: until they arrive, the reader shows the page you open as text.
 
 ### Recitation, with word-level read-along
 
@@ -68,7 +64,7 @@ Any verse can be shared as a mushaf image or as plain text.
 
 The reader carries a short reference for the marks printed on the page, so you can tap one rather than look it up:
 
-- The tajweed colour key used by the v4 edition: ghunnah, idgham with and without ghunnah, and the rest.
+- The tajweed colour key: ghunnah, idgham with and without ghunnah, and the rest.
 - The waqf marks. You can tap any stop sign in the text on its own.
 - The prostration verses, where sujood al-tilawah applies, with the supplication and its hadith reference.
 
@@ -78,9 +74,9 @@ Browse by surah or verse, search surah names or the verse text, or jump to a sur
 
 ### Reading themes and layout
 
-Reading themes are **separate from the app's own appearance**. You get Light, Sepia, Dark, and Nedaa, so you can read on a sepia page while the rest of the app stays dark. Editions with dedicated dark-theme page images offer them as an optional extra download.
+Reading themes are **separate from the app's own appearance**. You get Light, Sepia, Dark, and Nedaa, or Auto, so you can read on a sepia page while the rest of the app stays dark.
 
-Layout options cover a one-page or two-page spread (useful on tablets), horizontal page turns or vertical scrolling, and an auto-scroll at three speeds for hands-free reading.
+You read page by page, as one continuous strip, or as text. Continuous mode has an auto-scroll for hands-free reading, and on a wide screen you can show two facing pages, as in a printed mushaf.
 
 ### A Friday reminder for Surah Al-Kahf
 
@@ -88,16 +84,13 @@ An optional weekly reminder for Surah Al-Kahf on Fridays. It is off until you tu
 
 ## Downloading, storage, and offline use
 
-The mushaf editions are page images, so they are a real download rather than a few kilobytes of text. Nedaa is explicit about it:
+The Mushaf pages come in one download of about 50 MB, and the app shows the size before you start.
 
-- The download runs in two steps, pages first and decorations second, with per-page progress.
-- You can **start reading while it downloads.**
-- Downloads pause, resume, and retry, and a failed page does not lose the rest.
-- Choose light-only or light-and-dark images.
-- The app checks free space first and tells you what it needs, and warns before a large download over cellular.
-- Delete an edition on its own to free the space.
+- Until the download finishes, you can **read any page as text.**
+- If you lose the connection, the download carries on when you're back online.
+- If it stops, your place is kept, and you can try again.
 
-**Once an edition is downloaded, reading it needs no network.** The same applies to recitation you have downloaded. What still needs the network is fetching an edition or a reciter you have not downloaded yet.
+**Once the pages are on your device, reading needs no network.** The same applies to recitation you have downloaded. What still needs the network is the first page download and any reciter you have not downloaded yet.
 
 ## How Nedaa handles your data here
 
@@ -106,9 +99,9 @@ No account, no cloud sync, no advertising, no third-party tracking SDKs. Your bo
 Two things do leave the device, both controlled by a single **"Share anonymous usage stats"** switch in Settings. It is on by default, and you can turn it off at any time:
 
 - When you play a recitation, the app sends the recitation's id. It does not send who played it, when you read, or what you read.
-- When you install a mushaf edition, the app sends the edition version.
+- When you download an edition in the Classic reader, the app sends the edition version.
 
-Neither carries an account, a device identifier, or a user id, and each is sent at most once every thirty minutes for a given recitation or edition. They exist so we can see which reciters and editions get used, and they are the numbers published on the operational ledger on our home page. Everything else about your reading stays on your phone.
+Neither carries an account, a device identifier, or a user id, and each is sent at most once every thirty minutes for a given recitation or edition. The app sends neither until the reader has told you about them, the first time you open the Quran. They exist so we can see which reciters and editions get used, and the totals are published on our [privacy stance page](/privacy-stance#counters). Everything else about your reading stays on your phone.
 
 The full position is on the [Privacy page](/privacy).
 
@@ -116,11 +109,11 @@ The full position is on the [Privacy page](/privacy).
 
 ### Which mushaf does Nedaa use?
 
-The Madinah Mushaf from the King Fahd Glorious Qur'an Printing Complex, in three editions: 1405 (QCF v1), 1420 (QCF v2), and 1439 (QCF v4, with full tajweed colouring). All three use the standard 604-page layout.
+The Madinah Mushaf from the King Fahd Glorious Qur'an Printing Complex, on the standard 604-page layout, with tajweed colours you can turn on.
 
 ### Does the Quran reader work offline?
 
-Yes, once you have downloaded an edition. Text mode asks for no edition at all, only the small content file the app fetches once for both modes. Recitation works offline for surahs you have downloaded.
+Yes, once the Mushaf pages have downloaded. Text mode works before that. Recitation works offline for surahs you have downloaded.
 
 ### Can I follow the recitation on the page?
 
@@ -128,7 +121,7 @@ Yes. Read-along highlights either the whole verse or the individual word as it i
 
 ### Can I make the text bigger?
 
-In text mode, yes: from 20 to 48 points, by stepper or by pinching. The page-image mushaf reproduces a printed page, so its type is fixed; use text mode, or the **Bigger text** layout option, if the print is too small.
+In text mode, yes: from 20 to 48 points. The Mushaf page reproduces a printed page, so its type is fixed. Switch to text mode if the print is too small.
 
 ### What are "similar verses"?
 
@@ -161,4 +154,4 @@ Yes. Free, no ads, no paywalls, no subscriptions, no premium tier. The Quran rea
 - **Quranic Universal Library (QUL)** by **Tarteel** (`qul.tarteel.ai`): verse divisions and recitation timing.
 - **QuranicAudio** (`quranicaudio.com`) and **quran.com**: recitation audio, mirrored via QUL.
 
-The tool we wrote to render the mushaf page images is open source too, at [NedaaDevs/quran-image-generator](https://github.com/NedaaDevs/quran-image-generator). It takes the King Fahd Complex fonts and the layout database and writes out the page images, which is the slow part of building a mushaf reader. If you are building one, take it. We took the idea from [quran/quran.com-images](https://github.com/quran/quran.com-images).
+The tool we wrote to render the Classic reader's page images is open source too, at [NedaaDevs/quran-image-generator](https://github.com/NedaaDevs/quran-image-generator). It takes the King Fahd Complex fonts and the layout database and writes out the page images, which is the slow part of building a mushaf reader. If you are building one, take it. We took the idea from [quran/quran.com-images](https://github.com/quran/quran.com-images).

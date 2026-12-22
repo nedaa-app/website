@@ -45,7 +45,7 @@ export default {
   "home.quran.text":
     "Halaman yang anda kenali daripada Mushaf Madinah bercetak, dengan sorotan yang mengikuti bacaan.",
   "home.quran.f1":
-    "Tiga edisi Mushaf Madinah, atau teks biasa yang boleh dibesarkan",
+    "Warna tajwid jika anda mahu, atau teks biasa yang boleh dibesarkan",
   "home.quran.f2":
     "Sorotan mengikut bacaan, perkataan demi perkataan atau ayat demi ayat",
   "home.quran.f3": "Carian, penanda dan sorotan",

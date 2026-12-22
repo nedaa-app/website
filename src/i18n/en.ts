@@ -45,7 +45,7 @@ export default {
   "home.quran.text":
     "The page you know from the printed Madinah Mushaf, with a highlight that follows the recitation.",
   "home.quran.f1":
-    "Three Madinah Mushaf editions, or plain text you can enlarge",
+    "Tajweed colours if you want them, or plain text you can enlarge",
   "home.quran.f2": "Read-along highlights word by word or verse by verse",
   "home.quran.f3": "Search, bookmarks and highlights",
   "home.quran.link": "How the reader works",

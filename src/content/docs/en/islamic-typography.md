@@ -55,7 +55,7 @@ Pure image-based mushafs have their own cost: **the app can't react to where on 
 
 The technique that has emerged in serious Quran apps is **hybrid rendering**: the page background is a high-fidelity image, and a separate, precomputed map says where every glyph sits on it. The app knows the coordinates, so it draws an interactive region at the right on-screen position and uses it as a tap or highlight target.
 
-Nedaa's reader does this with a per-edition bounds database. Alongside each edition's page images we ship a `bounds-<version>.db` SQLite file holding, for every glyph, its surah, ayah, line number, x-offset, and width.
+Nedaa's Classic reader, the one from version 2, does this with a per-edition bounds database. Alongside each edition's page images we ship a `bounds-<version>.db` SQLite file holding, for every glyph, its surah, ayah, line number, x-offset, and width.
 
 To make an ayah tappable, or to highlight it during read-along, the reader queries that ayah's glyphs, groups them by line, and reduces each line to one rectangle. The page stays an image, so it keeps the calligraphy and the memorisation positions, and the app can still tell where you tapped.
 
@@ -67,7 +67,7 @@ When an ayah's glyphs are missing, the reader falls back to rendered text instea
 
 Most Madinah Mushaf page images trace back to the **King Fahd Quran Complex** (KFQC, also called King Fahd Glorious Quran Printing Complex) in Madinah. The complex has produced several editions over the decades, which the digital ecosystem calls **QCF v1, v2, and v4**. A v3 exists, but few projects distribute it publicly. They differ in calligraphic detail, diacritic placement conventions, and rendering generation.
 
-Nedaa supports v1, v2, and v4. We don't editorialise about which is "best". These are scholarly editions, and the choice is yours. We surface the version selector with visual previews so a user can pick the one that matches what they grew up with or memorised from.
+Nedaa's Classic reader supports v1, v2, and v4. We don't editorialise about which is "best". These are scholarly editions, and the choice is yours. We surface the version selector with visual previews so a user can pick the one that matches what they grew up with or memorised from.
 
 ## Searching across diacritics
 
