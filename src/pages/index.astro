@@ -59,9 +59,9 @@ const stores = [
           <span class="home-headline__line">{t('home.hero.line1')}</span>
           <span class="home-headline__line">{t('home.hero.line2')}</span>
         </h1>
+        <p class="home-lede" data-rise-now style="--i:1">{t('home.hero.lede')}</p>
         <div class="nedaa-horizon__row" data-rise-now style="--i:2">
           <a class="nedaa-button nedaa-button--lg" href="#get">{t('home.cta')}</a>
-          <span class="nedaa-horizon__facts">{t('home.hero.facts')}</span>
         </div>
         <ReleaseNote text={t('home.release.note')} />
       </div>
@@ -249,6 +249,27 @@ const stores = [
   /* Each line is its own block, so the browser balances it by itself when it wraps on a phone. */
   .home-headline__line {
     display: block;
+  }
+
+  /* Says in plain words what Nedaa is, for a reader or a machine that sees only the first screen. */
+  .home-lede {
+    margin: var(--nedaa-space-section) 0 0;
+    max-inline-size: 46ch;
+    color: var(--nedaa-color-ink);
+    font-size: clamp(var(--nedaa-type-body-size), 0.85rem + 0.7vw, var(--nedaa-type-headline-size));
+    line-height: 1.6;
+    text-wrap: pretty;
+  }
+
+  /* The sentence makes the opening copy taller: keep it under the header, and on a phone under the moon. */
+  .nedaa-horizon:first-child > .nedaa-horizon__copy {
+    padding-block-start: 6rem;
+  }
+
+  @media (max-width: 30rem) {
+    .nedaa-horizon:first-child > .nedaa-horizon__copy {
+      padding-block: 8.5rem 9rem;
+    }
   }
 
   /* The catalogue reads as one statement, a line per figure, the figure in the accent. */

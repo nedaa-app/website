@@ -18,7 +18,8 @@ export default {
   "meta.privacy":
     "Nedaa tidak memerlukan akaun dan tidak memaparkan iklan. Lihat data yang dikumpul dan yang tidak, sebab setiap kebenaran diminta, dan apa yang berlaku jika anda menolak.",
   "home.cta": "Dapatkan Nedaa",
-  "home.hero.facts": "Sumber terbuka. Tanpa iklan, tanpa akaun.",
+  "home.hero.lede":
+    "Nedaa ialah aplikasi waktu solat yang percuma dan bersumber terbuka untuk iPhone, Android dan Huawei, tanpa iklan, tanpa akaun dan tanpa penjejakan.",
   "home.release.note":
     "Halaman ini memaparkan Nedaa 3, yang akan keluar pada 1\u00a0Januari\u00a02027, insya-\u2060Allah. Sehingga itu, gedung aplikasi masih menawarkan versi\u00a02.",
   "home.alarm.title": "Penggera sebenar. Bukan pemberitahuan.",

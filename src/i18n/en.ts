@@ -18,7 +18,8 @@ export default {
   "meta.docs":
     "Guides to how Nedaa works: prayer-time calculation, the Fajr alarm, the Quran reader, Athkar, the Qada tracker and accessibility, with comparisons to other Islamic apps.",
   "home.cta": "Get Nedaa",
-  "home.hero.facts": "Open source. No ads, no account.",
+  "home.hero.lede":
+    "Nedaa is a free, open-source prayer times app for iPhone, Android and Huawei, with no ads, no account and no tracking.",
   "home.release.note":
     "This page shows Nedaa 3, which arrives on 1\u00a0January\u00a02027, in\u00a0sha\u00a0Allah. Until then, the stores have version\u00a02.",
   "home.alarm.title": "A real alarm. Not a notification.",
