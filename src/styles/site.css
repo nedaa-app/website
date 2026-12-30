@@ -716,6 +716,22 @@ html {
   display: none;
 }
 
+/* The bar counts down to the store only while it is sending the phone there.
+   The rest of the time it holds the store's button. */
+.site-redirect:not([data-sending]) > :is([data-role="msg"], [data-role="cancel"]),
+.site-redirect[data-sending] > [data-role="open"] {
+  display: none;
+}
+
+.site-redirect > [data-role="open"] {
+  flex: 1;
+}
+
+/* The bar stays on screen, so the page ends above it. */
+body:has(.site-redirect:not([hidden])) {
+  padding-block-end: 6rem;
+}
+
 /* A link that stands on its own line sits flush with the text above it;
    its padding stays for the touch target. */
 .nedaa-horizon__copy > .nedaa-link,

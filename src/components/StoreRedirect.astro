@@ -4,23 +4,24 @@ import { siteLocale, useTranslations } from '@/i18n/utils';
 
 const lang = siteLocale(Astro.currentLocale);
 const t = useTranslations(lang);
+
+const stores = [
+  { id: 'ios', url: release.iosUrl, cta: t('dl.ios.cta'), label: t('dl.redirect.ios') },
+  { id: 'android', url: release.androidUrl, cta: t('dl.gp.cta'), label: t('dl.redirect.android') },
+  { id: 'huawei', url: release.huaweiUrl, cta: t('dl.hw.cta'), label: t('dl.redirect.huawei') },
+];
 ---
 
-<div
-  id="store-redirect"
-  class="site-redirect"
-  role="status"
-  hidden
-  data-ios-url={release.iosUrl}
-  data-android-url={release.androidUrl}
-  data-huawei-url={release.huaweiUrl}
-  data-label-ios={t('dl.redirect.ios')}
-  data-label-android={t('dl.redirect.android')}
-  data-label-huawei={t('dl.redirect.huawei')}
-  data-notice={t('dl.redirect.notice')}
->
+<div id="store-redirect" class="site-redirect" role="status" hidden data-notice={t('dl.redirect.notice')}>
   <span data-role="msg"></span>
   <button type="button" class="nedaa-button nedaa-button--outline" data-role="cancel">{t('dl.redirect.cancel')}</button>
+  {
+    stores.map((s) => (
+      <a class="nedaa-button" href={s.url} rel="noopener noreferrer" data-role="open" data-store={s.id} data-label={s.label}>
+        {s.cta}
+      </a>
+    ))
+  }
 </div>
 
 <script>
@@ -36,23 +37,32 @@ const t = useTranslations(lang);
   if (el) {
     const store = detectStore();
 
-    const url = store && el.dataset[`${store}Url`];
+    const links = [...el.querySelectorAll<HTMLAnchorElement>('[data-role="open"]')];
+    const open = links.find((a) => a.dataset.store === store);
     const msg = el.querySelector<HTMLElement>('[data-role="msg"]');
-    const btn = el.querySelector<HTMLButtonElement>('[data-role="cancel"]');
+    const cancel = el.querySelector<HTMLButtonElement>('[data-role="cancel"]');
 
-    if (store && url && msg && btn) {
-      const label = el.dataset[`label${store[0].toUpperCase()}${store.slice(1)}`] ?? '';
-      msg.textContent = (el.dataset.notice ?? '').replace('{store}', label);
+    if (store && open && msg && cancel) {
+      links.filter((a) => a !== open).forEach((a) => a.remove());
+
+      // Googlebot's phone crawler reports Android, follows a scripted redirect, and then files
+      // the page as a redirect and keeps it out of the index. So the plain address only offers
+      // the store. A visit that came through nedaa.dev, where the app's share link points,
+      // carries that domain's tag and is still sent on.
+      if (new URLSearchParams(location.search).get('utm_source') === 'nedaa.dev') {
+        msg.textContent = (el.dataset.notice ?? '').replace('{store}', open.dataset.label ?? '');
+        el.dataset.sending = '';
+        const timer = window.setTimeout(() => {
+          track('store_redirect', store);
+          window.location.href = open.href;
+        }, 1000);
+        cancel.addEventListener('click', () => {
+          window.clearTimeout(timer);
+          track('store_redirect_cancelled', store);
+          delete el.dataset.sending;
+        });
+      }
       el.hidden = false;
-      const timer = window.setTimeout(() => {
-        track('store_redirect', store);
-        window.location.href = url;
-      }, 1000);
-      btn.addEventListener('click', () => {
-        window.clearTimeout(timer);
-        track('store_redirect_cancelled', store);
-        el.hidden = true;
-      });
     }
   }
 </script>

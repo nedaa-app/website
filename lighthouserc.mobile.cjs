@@ -10,8 +10,6 @@ module.exports = {
   ci: {
     collect: {
       ...base.ci.collect,
-      // On a phone, /download/ sends the visitor straight to their store.
-      url: base.ci.collect.url.filter((url) => !url.includes('/download/')),
       settings: {},
     },
     assert: {
