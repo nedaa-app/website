@@ -141,7 +141,7 @@ The measurement methodology above is reproducible and we'd welcome comparable re
 
 ## Contribute results
 
-If you run this protocol on any prayer-time app and want to publish results, open an issue at <https://github.com/NedaaDevs/nedaa/issues> with title `[alarm benchmark] <app name> v<version> on <device>` and include your 30-day numbers in the schema above.
+If you run this protocol on any prayer-time app and want to publish results, open an issue at <https://github.com/nedaa-app/nedaa/issues> with title `[alarm benchmark] <app name> v<version> on <device>` and include your 30-day numbers in the schema above.
 
 We'll publish results, including ones for Nedaa that show problems we need to fix.
 

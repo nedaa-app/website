@@ -23,7 +23,7 @@ description: "أحد عشر تطبيقًا لرمضان 2027 بحسب ما يق�
 | حصن المسلم (Hisn&nbsp;Elmoslem) | الأذكار | مجاني | لا يذكرها المتجر | منشورة برخصة GPL-3.0 | [Google Play](https://play.google.com/store/apps/details?id=com.hassaneltantawy.hisnelmoslem) · [F-Droid](https://f-droid.org/packages/com.hassaneltantawy.hisnelmoslem/) · [GitHub](https://github.com/muslimpack/HisnElmoslem_App) |
 | Mawaqit | مواقيت الصلاة كما يحددها مسجدك | مجاني | لا يذكرها المتجر | لم نجد شيفرة تطبيق الهاتف | [App Store](https://apps.apple.com/us/app/id1460522683) · [Google Play](https://play.google.com/store/apps/details?id=com.kanout.mawaqit) · [GitHub](https://github.com/mawaqit) |
 | Muslim Pro | مواقيت الصلاة والقرآن | مجاني وفيه مشتريات | يتضمن إعلانات | لم نجدها | [App Store](https://apps.apple.com/us/app/id388389451) · [Google Play](https://play.google.com/store/apps/details?id=com.bitsmedia.android.muslimpro) |
-| نِداء | مواقيت الصلاة والقرآن والأذكار | مجاني | لا يذكرها المتجر | منشورة برخصة GPL-3.0 | [App Store](https://apps.apple.com/us/app/id6740703900) · [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android) · [AppGallery](https://appgallery.huawei.com/app/C114573733) · [GitHub](https://github.com/NedaaDevs/nedaa) |
+| نِداء | مواقيت الصلاة والقرآن والأذكار | مجاني | لا يذكرها المتجر | منشورة برخصة GPL-3.0 | [App Store](https://apps.apple.com/us/app/id6740703900) · [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android) · [AppGallery](https://appgallery.huawei.com/app/C114573733) · [GitHub](https://github.com/nedaa-app/nedaa) |
 | Pillars | مواقيت الصلاة والقبلة | مجاني، وفيه اشتراك مدفوع في App Store | لا يذكرها المتجر | لم نجدها | [App Store](https://apps.apple.com/us/app/id1559086853) · [Google Play](https://play.google.com/store/apps/details?id=com.pillars.pillars) |
 | تطبيقات Quran.com | قراءة القرآن | مجانية | لا يذكرها المتجر | منشورة: تطبيق أندرويد برخصة GPL-3.0، ومحرّك تطبيق آيفون برخصة Apache-2.0 | [App Store](https://apps.apple.com/us/app/id1118663303) · [Google Play](https://play.google.com/store/apps/details?id=com.quran.labs.androidquran) · [GitHub](https://github.com/quran) |
 | Sadiq | مواقيت الصلاة والقرآن | مجاني | لا يذكرها المتجر | لم نجدها | [App Store](https://apps.apple.com/us/app/id6737553439) · [Google Play](https://play.google.com/store/apps/details?id=com.greentech.sadiq) |
@@ -66,7 +66,7 @@ description: "أحد عشر تطبيقًا لرمضان 2027 بحسب ما يق�
 
 - **Al-Azan:** برخصة AGPL-3.0، في [meypod/al-azan-compose](https://github.com/meypod/al-azan-compose).
 - **حصن المسلم:** برخصة GPL-3.0، في [muslimpack/HisnElmoslem_App](https://github.com/muslimpack/HisnElmoslem_App).
-- **نِداء:** برخصة GPL-3.0، في [NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa).
+- **نِداء:** برخصة GPL-3.0، في [nedaa-app/nedaa](https://github.com/nedaa-app/nedaa).
 - **تطبيقات Quran.com:** [تطبيق أندرويد](https://github.com/quran/quran_android) برخصة GPL-3.0، و[محرّك تطبيق آيفون](https://github.com/quran/quran-ios) برخصة Apache-2.0.
 
 وتنشر Mawaqit و Tarteel أدوات ومكتبات برمجية على GitHub، وكذلك مؤسسة Greentech Apps التي تطوّر Sadiq. لكننا لم نجد مستودعًا لتطبيق Mawaqit على الهاتف، ولا لتطبيق Tarteel، ولا لتطبيق Sadiq. ولم نجد كذلك مستودعًا لأي من Athan و Muslim Pro و Pillars و"صلاتك".
@@ -106,4 +106,4 @@ description: "أحد عشر تطبيقًا لرمضان 2027 بحسب ما يق�
 
 لم نثبّت التطبيقات ولم نجرّبها، ولم ننظر هل يطلب أحدها إنشاء حساب. والمطوّرون هم من يكتبون بيانات تطبيقاتهم في المتاجر، وقد يغيّرونها، فراجع صفحة التطبيق قبل أن تختار.
 
-إن وجدت في الجدول معلومة خاطئة أو قديمة، فراسلنا على support [at] nedaa.app أو اكتب لنا في [صفحة المشكلات على GitHub](https://github.com/NedaaDevs/nedaa/issues). وسنصحّح الصف ونحدّث تاريخ الصفحة.
+إن وجدت في الجدول معلومة خاطئة أو قديمة، فراسلنا على support [at] nedaa.app أو اكتب لنا في [صفحة المشكلات على GitHub](https://github.com/nedaa-app/nedaa/issues). وسنصحّح الصف ونحدّث تاريخ الصفحة.

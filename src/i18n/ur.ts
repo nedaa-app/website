@@ -219,7 +219,7 @@ export default {
   "pp.foot3.b":
     "اگر کوئی اہم تبدیلی ہوئی تو ہم ایپ میں ایک بار ایک نوٹس دکھائیں گے جسے آپ بند کر سکیں گے، کوئی لمبی تحریر نہیں جسے مانے بغیر آپ نماز کی طرف نہ بڑھ سکیں۔",
   "pp.contact": "کوئی سوال؟",
-  "pp.gov": "GPLv3 کے تحت · کوڈ github.com/NedaaDevs/nedaa پر",
+  "pp.gov": "GPLv3 کے تحت · کوڈ github.com/nedaa-app/nedaa پر",
   "pp.exodus": "Exodus Privacy کی آزادانہ جانچ · کوئی ٹریکر نہیں ملا",
   // open source and support pages
   "stub.open.title": "کوڈ پڑھیں، مسئلہ رپورٹ کریں، ایک جملہ ترجمہ کریں۔",

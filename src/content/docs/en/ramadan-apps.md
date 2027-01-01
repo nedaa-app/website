@@ -23,7 +23,7 @@ Ramadan 1448 should begin around 8 February 2027. The first day depends on the m
 | Hisn Elmoslem | Athkar | Free | None listed | Public, GPL-3.0 | [Google Play](https://play.google.com/store/apps/details?id=com.hassaneltantawy.hisnelmoslem) · [F-Droid](https://f-droid.org/packages/com.hassaneltantawy.hisnelmoslem/) · [GitHub](https://github.com/muslimpack/HisnElmoslem_App) |
 | Mawaqit | Prayer times from your mosque | Free | None listed | None found for the phone app | [App Store](https://apps.apple.com/us/app/id1460522683) · [Google Play](https://play.google.com/store/apps/details?id=com.kanout.mawaqit) · [GitHub](https://github.com/mawaqit) |
 | Muslim Pro | Prayer times, Quran | Free, with in-app purchases | Contains ads | None found | [App Store](https://apps.apple.com/us/app/id388389451) · [Google Play](https://play.google.com/store/apps/details?id=com.bitsmedia.android.muslimpro) |
-| Nedaa | Prayer times, Quran, athkar | Free | None listed | Public, GPL-3.0 | [App Store](https://apps.apple.com/us/app/id6740703900) · [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android) · [AppGallery](https://appgallery.huawei.com/app/C114573733) · [GitHub](https://github.com/NedaaDevs/nedaa) |
+| Nedaa | Prayer times, Quran, athkar | Free | None listed | Public, GPL-3.0 | [App Store](https://apps.apple.com/us/app/id6740703900) · [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android) · [AppGallery](https://appgallery.huawei.com/app/C114573733) · [GitHub](https://github.com/nedaa-app/nedaa) |
 | Pillars | Prayer times, Qibla | Free, with a paid tier on the App Store | None listed | None found | [App Store](https://apps.apple.com/us/app/id1559086853) · [Google Play](https://play.google.com/store/apps/details?id=com.pillars.pillars) |
 | Quran.com apps | Reading the Quran | Free | None listed | Public: GPL-3.0 on Android, Apache-2.0 for the iPhone app's engine | [App Store](https://apps.apple.com/us/app/id1118663303) · [Google Play](https://play.google.com/store/apps/details?id=com.quran.labs.androidquran) · [GitHub](https://github.com/quran) |
 | Sadiq | Prayer times, Quran | Free | None listed | None found | [App Store](https://apps.apple.com/us/app/id6737553439) · [Google Play](https://play.google.com/store/apps/details?id=com.greentech.sadiq) |
@@ -66,7 +66,7 @@ Four publish the code of the app itself:
 
 - **Al-Azan** — AGPL-3.0, at [meypod/al-azan-compose](https://github.com/meypod/al-azan-compose).
 - **Hisn Elmoslem** — GPL-3.0, at [muslimpack/HisnElmoslem_App](https://github.com/muslimpack/HisnElmoslem_App).
-- **Nedaa** — GPL-3.0, at [NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa).
+- **Nedaa** — GPL-3.0, at [nedaa-app/nedaa](https://github.com/nedaa-app/nedaa).
 - **Quran.com apps** — [Quran for Android](https://github.com/quran/quran_android) under GPL-3.0, and [the engine of the iPhone app](https://github.com/quran/quran-ios) under Apache-2.0.
 
 Mawaqit and Tarteel publish tools and libraries on GitHub, and so does Greentech Apps Foundation, which makes Sadiq. We found no repository for the Mawaqit phone app, the Tarteel app or Sadiq, and none for Athan, Muslim Pro, Pillars or Salatuk.
@@ -106,4 +106,4 @@ For each app we read four things on 30 December 2026: its US App Store page, its
 
 We did not install the apps or test them, and we did not check whether an app asks you to create an account. Developers declare the store labels themselves and can change them, so look at the live page before you decide.
 
-If a row is wrong or out of date, write to support [at] nedaa.app or open an issue at [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa/issues). We will fix the row and change the date on this page.
+If a row is wrong or out of date, write to support [at] nedaa.app or open an issue at [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa/issues). We will fix the row and change the date on this page.

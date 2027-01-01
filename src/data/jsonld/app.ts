@@ -5,7 +5,7 @@ export const APP_ID = `${SITE}/#app`;
 export const APP_NAME = 'Nedaa';
 export const APP_NAME_AR = 'نِداء';
 
-const REPO = 'https://github.com/NedaaDevs/nedaa';
+const REPO = 'https://github.com/nedaa-app/nedaa';
 const WIKIDATA = 'https://www.wikidata.org/wiki/Q139713362';
 
 // The store URL without the region and query the iTunes lookup adds.
@@ -40,5 +40,5 @@ export const organization = {
   url: `${SITE}/`,
   logo: `${SITE}/logo.png`,
   email: 'support@nedaa.app',
-  sameAs: ['https://github.com/NedaaDevs'],
+  sameAs: ['https://github.com/nedaa-app'],
 };

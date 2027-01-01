@@ -61,7 +61,7 @@ export default {
           name: 'Is Nedaa free?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes. Free, no ads, no paywalls, no subscriptions, no premium tier. Open source on GitHub at NedaaDevs/nedaa.',
+            text: 'Yes. Free, no ads, no paywalls, no subscriptions, no premium tier. Open source on GitHub at nedaa-app/nedaa.',
           },
         },
       ],

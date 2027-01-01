@@ -47,7 +47,7 @@ An optional toggle hides the count from your notifications. With privacy mode on
 
 ## How Nedaa handles your data
 
-No account, no cloud sync, no advertising, no third-party tracking SDKs. Your qada count and notes live in a local SQLite database on your device. There is no crash-reporting SDK; diagnostic logs stay on your device and reach us only if you share them. Source at [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa).
+No account, no cloud sync, no advertising, no third-party tracking SDKs. Your qada count and notes live in a local SQLite database on your device. There is no crash-reporting SDK; diagnostic logs stay on your device and reach us only if you share them. Source at [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa).
 
 The full position is on the [Privacy page](/privacy).
 
@@ -85,12 +85,12 @@ No. Nedaa does not collect personal data and therefore has nothing to sell. Ther
 
 ### Is Nedaa free?
 
-Yes. Free, no ads, no paywalls, no subscriptions, no premium tier. Open source on GitHub at `NedaaDevs/nedaa`.
+Yes. Free, no ads, no paywalls, no subscriptions, no premium tier. Open source on GitHub at `nedaa-app/nedaa`.
 
 ## Get Nedaa
 
 - **iOS:** [App Store](https://apps.apple.com/app/id6740703900), bundle id `dev.nedaa.app`
 - **Android:** [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android), package `dev.nedaa.android`
 - **Huawei:** [AppGallery](https://appgallery.huawei.com/app/C114573733), same package, separate `production-hms` build with no Google dependencies
-- **Source:** [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa)
+- **Source:** [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa)
 - **Support:** support [at] nedaa.app

@@ -50,7 +50,7 @@ Counting matters more than measuring once. The protocol:
 3. **Count supplications per category.** Match supplications to Hisn al-Muslim entries by content, not by title. The same supplication can appear under different titles across apps.
 4. **Note whether audio exists for each supplication.** If audio is per-category rather than per-supplication, note that and count categories with audio.
 5. **Check the app's About screen, settings, or store description for a source disclosure.** Record what you find.
-6. **Submit your counts.** Open an issue on `github.com/NedaaDevs/nedaa` with the app name, version, and your numbers. We'll add the row.
+6. **Submit your counts.** Open an issue on `github.com/nedaa-app/nedaa` with the app name, version, and your numbers. We'll add the row.
 
 ## Results table
 
@@ -66,7 +66,7 @@ Numbers in *italics* are reproducible from Nedaa's open codebase. Nedaa is the o
 The 267 / 132 figures come straight from the SQLite database bundled with the Nedaa app, `assets/db/hisn-muslim.db` in the open repository. To reproduce:
 
 ```bash
-git clone https://github.com/NedaaDevs/nedaa.git
+git clone https://github.com/nedaa-app/nedaa.git
 cd nedaa
 sqlite3 assets/db/hisn-muslim.db "SELECT COUNT(*) FROM athkar;"        # 267
 sqlite3 assets/db/hisn-muslim.db "SELECT COUNT(*) FROM categories;"    # 132
@@ -96,7 +96,7 @@ Coverage is a fact that should be visible at install time, not a discovery the u
 If you've used another athkar app and want to count its coverage:
 
 1. Follow the protocol above. Take ~30 minutes per app, less if the app is small.
-2. Open an issue at <https://github.com/NedaaDevs/nedaa/issues> with the title `[athkar benchmark] <app name> v<version>`.
+2. Open an issue at <https://github.com/nedaa-app/nedaa/issues> with the title `[athkar benchmark] <app name> v<version>`.
 3. Include your counts in the field shape above. Note the date you measured (apps update).
 4. We'll publish your row with credit (or anonymously if you prefer).
 

@@ -1,5 +1,5 @@
 /**
- * Pulls public repo metadata + recent commits from NedaaDevs/nedaa at build
+ * Pulls public repo metadata + recent commits from nedaa-app/nedaa at build
  * time. Used by the Open Source section so the website shows real activity,
  * not a mocked commit list.
  */
@@ -8,7 +8,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getRepo, getCommits } from '@/lib/api/github';
 
-const REPO = 'NedaaDevs/nedaa';
+const REPO = 'nedaa-app/nedaa';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'src/data/github.json');
 

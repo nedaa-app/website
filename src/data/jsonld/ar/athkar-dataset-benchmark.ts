@@ -26,7 +26,7 @@ export default {
       creator: { '@type': 'Person', name: 'سعيد بن علي بن وهف القحطاني' },
       distribution: {
         '@type': 'DataDownload',
-        contentUrl: 'https://github.com/NedaaDevs/nedaa',
+        contentUrl: 'https://github.com/nedaa-app/nedaa',
         encodingFormat: 'application/vnd.sqlite3',
       },
       variableMeasured: ['عدد الأبواب: 132', 'عدد الأذكار: 267'],

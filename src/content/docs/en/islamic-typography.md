@@ -109,7 +109,7 @@ The typographic decisions inside a Quran app aren't visible to most users, but t
 
 Most of these decisions are defensible, and none of the options is *wrong*. They are still decisions, and they belong in the open where you can evaluate them. That's the job of writing this piece.
 
-Nedaa's source code is at `github.com/NedaaDevs/nedaa`. The Quran reader's design document is at `docs/plans/2026-03-14-quran-mushaf-reader-design.md` in that repo. Anything we got wrong here, you can audit; anything we describe, you can verify.
+Nedaa's source code is at `github.com/nedaa-app/nedaa`. The Quran reader's design document is at `docs/plans/2026-03-14-quran-mushaf-reader-design.md` in that repo. Anything we got wrong here, you can audit; anything we describe, you can verify.
 
 ## Credit
 

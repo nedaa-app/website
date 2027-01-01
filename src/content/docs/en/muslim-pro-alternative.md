@@ -23,7 +23,7 @@ Everything below is sourced and date-stamped; the framework behind these dimensi
 | **"Data Linked to You" (own App Store label)** | Location, contact info, user content, identifiers — purposes include third-party advertising | Nothing |
 | **Data collected, not linked to identity** | Precise location, usage data, diagnostics | Coarse location |
 | **Location precision** | Precise and coarse | Coarse only |
-| **Source code** | Closed | Open — GPL-3.0, [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa) |
+| **Source code** | Closed | Open — GPL-3.0, [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa) |
 
 _App Store labels and prices as declared on apps.apple.com, July 2026. Labels are self-reported by each developer and can change; check the live listings for the current state._
 
@@ -67,7 +67,7 @@ Choose Nedaa if you want prayer times, a Fajr alarm that reliably fires, Athkar 
 
 - **iOS:** [App Store](https://apps.apple.com/app/id6740703900)
 - **Android:** [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android) · [Huawei AppGallery](https://appgallery.huawei.com/app/C114573733)
-- **Source:** [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa)
+- **Source:** [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa)
 
 ## Sources
 

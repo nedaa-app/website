@@ -81,7 +81,7 @@ The difference between a circle in the image and a circle the app draws is four 
 
 None of that matters if you are exporting for print. Bake them in.
 
-Ours is [NedaaDevs/quran-image-generator](https://github.com/NedaaDevs/quran-image-generator), on Bun, TypeScript, SQLite and a canvas library rather than Perl, MySQL and GD, which let us keep it in the same pipeline as the app. It writes both variants: `pages/001..604.png`, and `lines/{page}/001..015.png`, fifteen per page.
+Ours is [nedaa-app/quran-image-generator](https://github.com/nedaa-app/quran-image-generator), on Bun, TypeScript, SQLite and a canvas library rather than Perl, MySQL and GD, which let us keep it in the same pipeline as the app. It writes both variants: `pages/001..604.png`, and `lines/{page}/001..015.png`, fifteen per page.
 
 ## Search: strip the tashkeel
 
@@ -128,6 +128,6 @@ Images are still a sound choice. Any platform can show a picture, the tools abov
 ## Start here
 
 - [Quran Engine](https://quran.ws/blocks/quran-engine) — draw the pages as vectors instead.
-- [quran-image-generator](https://github.com/NedaaDevs/quran-image-generator) — render the pages.
+- [quran-image-generator](https://github.com/nedaa-app/quran-image-generator) — render the pages.
 - [Why Quran apps look the way they do](/docs/islamic-typography) — the long version of the typography argument.
-- [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa) — our reader, open source, if you want to read how any of the above is wired up.
+- [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa) — our reader, open source, if you want to read how any of the above is wired up.

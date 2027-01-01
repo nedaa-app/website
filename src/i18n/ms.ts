@@ -225,7 +225,7 @@ export default {
   "pp.foot3.b":
     "Jika ada perubahan penting, kami akan memaparkan satu notis dalam aplikasi, sekali sahaja dan boleh ditutup, bukan teks panjang yang mesti anda terima sebelum dapat terus bersolat.",
   "pp.contact": "Ada soalan?",
-  "pp.gov": "Tertakluk kepada GPLv3 · kod di github.com/NedaaDevs/nedaa",
+  "pp.gov": "Tertakluk kepada GPLv3 · kod di github.com/nedaa-app/nedaa",
   "pp.exodus":
     "Diimbas secara bebas oleh Exodus Privacy · tiada penjejak ditemui",
   // open source and support pages

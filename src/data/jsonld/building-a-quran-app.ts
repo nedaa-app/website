@@ -35,7 +35,7 @@ export default {
         {
           '@type': 'SoftwareSourceCode',
           name: 'quran-image-generator',
-          codeRepository: 'https://github.com/NedaaDevs/quran-image-generator',
+          codeRepository: 'https://github.com/nedaa-app/quran-image-generator',
         },
         {
           '@type': 'SoftwareSourceCode',

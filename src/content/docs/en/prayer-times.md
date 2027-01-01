@@ -81,7 +81,7 @@ Nedaa ships native widgets for both iOS (lock screen and home screen) and Androi
 
 Nedaa doesn't have a server profile of you. No account, no cloud sync, no advertising, no third-party tracking SDKs. Location is used at low accuracy on the device only, just enough to compute your prayer times.
 
-Deny the permission and you can pick a city or enter coordinates instead, in which case the app never reads your device location. There is no crash-reporting SDK; diagnostic logs stay on your device and reach us only if you share them. The source is at [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa).
+Deny the permission and you can pick a city or enter coordinates instead, in which case the app never reads your device location. There is no crash-reporting SDK; diagnostic logs stay on your device and reach us only if you share them. The source is at [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa).
 
 The full position is on the [Privacy page](/privacy).
 
@@ -128,7 +128,7 @@ Yes. Free, no ads, no paywalls, no subscriptions, no premium tier.
 - **iOS:** [App Store](https://apps.apple.com/app/id6740703900), bundle id `dev.nedaa.app`
 - **Android:** [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android), package `dev.nedaa.android`
 - **Huawei:** [AppGallery](https://appgallery.huawei.com/app/C114573733), same package, separate `production-hms` build with no Google dependencies
-- **Source:** [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa)
+- **Source:** [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa)
 - **Support:** support [at] nedaa.app
 
 ## Credit

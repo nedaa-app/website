@@ -60,5 +60,5 @@ No. There is no account, and Nedaa does not collect personal data. There are no 
 - **iOS:** [App Store](https://apps.apple.com/app/id6740703900), bundle id `dev.nedaa.app`
 - **Android:** [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android), package `dev.nedaa.android`
 - **Huawei:** [AppGallery](https://appgallery.huawei.com/app/C114573733), same package, separate `production-hms` build with no Google dependencies
-- **Source:** [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa)
+- **Source:** [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa)
 - **Support:** support [at] nedaa.app

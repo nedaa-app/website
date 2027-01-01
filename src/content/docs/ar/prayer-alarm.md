@@ -81,7 +81,7 @@ description: "منبّها الفجر والجمعة في نِداء يستخد�
 
 ## كيف يتعامل نِداء مع بياناتك
 
-باختصار: لا يحتفظ نِداء على خوادمه بأيّ ملفٍّ عنك. لا حساب، ولا مزامنة سحابية، ولا إعلانات، ولا أدوات تتبّع. تُحفظ إعدادات المنبّه في قاعدة بيانات SQLite محلّية على جهازك. لا توجد أداة لتقارير الأعطال؛ فالسجلّات التشخيصية تبقى على جهازك ولا تصلنا إلا إن شاركتها بنفسك. الشيفرة المصدرية منشورة على [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa).
+باختصار: لا يحتفظ نِداء على خوادمه بأيّ ملفٍّ عنك. لا حساب، ولا مزامنة سحابية، ولا إعلانات، ولا أدوات تتبّع. تُحفظ إعدادات المنبّه في قاعدة بيانات SQLite محلّية على جهازك. لا توجد أداة لتقارير الأعطال؛ فالسجلّات التشخيصية تبقى على جهازك ولا تصلنا إلا إن شاركتها بنفسك. الشيفرة المصدرية منشورة على [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa).
 
 التفاصيل كاملة في [صفحة الخصوصية](/ar/privacy).
 
@@ -124,5 +124,5 @@ AlarmKit إطار عمل في iOS، **أُطلق في iOS 26**، يتيح للت
 - **آيفون:** [App Store](https://apps.apple.com/app/id6740703900)، `dev.nedaa.app`
 - **أندرويد:** [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android)، `dev.nedaa.android`
 - **هواوي:** [AppGallery](https://appgallery.huawei.com/app/C114573733)، الحزمة نفسها في إصدار `production-hms` مستقلّ بلا اعتمادٍ على خدمات قوقل
-- **الشيفرة المصدرية:** [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa)
+- **الشيفرة المصدرية:** [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa)
 - **الدعم:** support [at] nedaa.app

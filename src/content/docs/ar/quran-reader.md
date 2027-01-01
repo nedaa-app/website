@@ -144,7 +144,7 @@ description: يعرض نِداء مصحف المدينة من إصدار مجم�
 - **آيفون:** [App Store](https://apps.apple.com/app/id6740703900)، `dev.nedaa.app`
 - **أندرويد:** [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android)، `dev.nedaa.android`
 - **هواوي:** [AppGallery](https://appgallery.huawei.com/app/C114573733)، نفس الحزمة بنسخة `production-hms` مستقلّة بلا اعتماد على خدمات قوقل
-- **المصدر:** github.com/NedaaDevs/nedaa
+- **المصدر:** github.com/nedaa-app/nedaa
 - **الدعم:** support [at] nedaa.app
 
 ## شكر وتقدير
@@ -154,4 +154,4 @@ description: يعرض نِداء مصحف المدينة من إصدار مجم�
 - **المكتبة القرآنية الشاملة (QUL)** من **ترتيل** (`qul.tarteel.ai`): تقسيمات الآيات وتوقيتات التلاوة.
 - **QuranicAudio** (`quranicaudio.com`) و**quran.com**: صوت التلاوة، عبر نسخة تستضيفها QUL.
 
-والأداة التي كتبناها لتوليد صور الصفحات في "التصميم السابق للمصحف" مفتوحة المصدر كذلك، على [NedaaDevs/quran-image-generator](https://github.com/NedaaDevs/quran-image-generator). تأخذ خطوط مجمّع الملك فهد وقاعدة بيانات التخطيط وتُخرج صور الصفحات، وإخراج الصور أبطأ ما في بناء مصحف رقميّ. فإن كنت تبني واحدًا فخذها. وقد استفدنا في فكرتها من [quran/quran.com-images](https://github.com/quran/quran.com-images).
+والأداة التي كتبناها لتوليد صور الصفحات في "التصميم السابق للمصحف" مفتوحة المصدر كذلك، على [nedaa-app/quran-image-generator](https://github.com/nedaa-app/quran-image-generator). تأخذ خطوط مجمّع الملك فهد وقاعدة بيانات التخطيط وتُخرج صور الصفحات، وإخراج الصور أبطأ ما في بناء مصحف رقميّ. فإن كنت تبني واحدًا فخذها. وقد استفدنا في فكرتها من [quran/quran.com-images](https://github.com/quran/quran.com-images).

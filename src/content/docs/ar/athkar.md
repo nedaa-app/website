@@ -50,7 +50,7 @@ description: أذكار الصباح والمساء في نِداء من كتا�
 
 ## بياناتك
 
-لا حساب، ولا مزامنة سحابية، ولا إعلانات، ولا أدوات تتبّع من أطراف أخرى. ما قرأته من الأذكار، وأذكارك الخاصة، والملفات الصوتية، وأيام التزامك، كلها محفوظة على جهازك. وليس في التطبيق أداة خارجية لتقارير الأعطال، فسجلات الأعطال تبقى على جهازك ولا تصلنا إلا إذا أرسلتها أنت. والشيفرة المصدرية منشورة على [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa).
+لا حساب، ولا مزامنة سحابية، ولا إعلانات، ولا أدوات تتبّع من أطراف أخرى. ما قرأته من الأذكار، وأذكارك الخاصة، والملفات الصوتية، وأيام التزامك، كلها محفوظة على جهازك. وليس في التطبيق أداة خارجية لتقارير الأعطال، فسجلات الأعطال تبقى على جهازك ولا تصلنا إلا إذا أرسلتها أنت. والشيفرة المصدرية منشورة على [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa).
 
 التفاصيل كاملة في [صفحة الخصوصية](/ar/privacy).
 
@@ -89,7 +89,7 @@ description: أذكار الصباح والمساء في نِداء من كتا�
 - **آيفون:** [App Store](https://apps.apple.com/app/id6740703900)، `dev.nedaa.app`
 - **أندرويد:** [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android)، `dev.nedaa.android`
 - **هواوي:** [AppGallery](https://appgallery.huawei.com/app/C114573733)، الحزمة نفسها، بنسخة `production-hms` مستقلة لا تعتمد على خدمات قوقل
-- **الشيفرة المصدرية:** [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa)
+- **الشيفرة المصدرية:** [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa)
 - **الدعم:** support [at] nedaa.app
 
 ## شكر وتقدير

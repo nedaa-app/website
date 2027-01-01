@@ -1,5 +1,5 @@
-[![CI](https://github.com/NedaaDevs/website-v2/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/NedaaDevs/website-v2/actions/workflows/ci.yml)
-[![Deploy](https://github.com/NedaaDevs/website-v2/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/NedaaDevs/website-v2/actions/workflows/deploy.yml)
+[![CI](https://github.com/nedaa-app/website/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/nedaa-app/website/actions/workflows/ci.yml)
+[![Deploy](https://github.com/nedaa-app/website/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/nedaa-app/website/actions/workflows/deploy.yml)
 
 # nedaa-website
 

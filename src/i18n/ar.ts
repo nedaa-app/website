@@ -233,7 +233,7 @@ export default {
   "pp.foot3.b":
     "إن غيّرنا شيئًا جوهريًا، نعرض داخل التطبيق إشعارًا واحدًا يمكنك إغلاقه، ولا نفرض عليك قبول صفحاتٍ طويلة قبل أن تعود إلى صلاتك.",
   "pp.contact": "سؤال؟",
-  "pp.gov": "بموجب GPLv3 · الشيفرة المصدرية على github.com/NedaaDevs/nedaa",
+  "pp.gov": "بموجب GPLv3 · الشيفرة المصدرية على github.com/nedaa-app/nedaa",
   "pp.exodus": "فحصٌ مستقلٌّ من Exodus Privacy · لا متتبِّعات",
   // docs
   "docs.title": "كيف يعمل نِداء.",

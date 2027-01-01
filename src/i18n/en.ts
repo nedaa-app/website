@@ -249,7 +249,7 @@ export default {
   "pp.foot3.b":
     "If we change anything material, we’ll show a one-time, dismissible notice in the app, never a wall of text you have to accept to continue praying.",
   "pp.contact": "Questions?",
-  "pp.gov": "Governed under GPLv3 · code at github.com/NedaaDevs/nedaa",
+  "pp.gov": "Governed under GPLv3 · code at github.com/nedaa-app/nedaa",
   "pp.exodus": "Scanned independently by Exodus Privacy · no trackers found",
   // docs
   "docs.title": "How Nedaa works.",

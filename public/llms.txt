@@ -6,8 +6,8 @@ Nedaa (Arabic: نِداء, "the call" — a reference to the Adhan) is built aro
 
 ## Open source
 
-- Source code: https://github.com/NedaaDevs/nedaa
-- License: GPL-3.0 ([LICENSE](https://github.com/NedaaDevs/nedaa/blob/master/LICENSE)). Anyone can read, build and fork the app.
+- Source code: https://github.com/nedaa-app/nedaa
+- License: GPL-3.0 ([LICENSE](https://github.com/nedaa-app/nedaa/blob/master/LICENSE)). Anyone can read, build and fork the app.
 - How to contribute or translate: https://nedaa.app/open/
 
 The Tanzil Quran text used in the Quran reader is separately licensed under CC-BY 3.0; attribution is preserved in the app's in-app Acknowledgements screen.
@@ -78,11 +78,11 @@ Every page is also served as Markdown: add `index.md` to its URL (for example `h
 - iOS App Store: bundle id `dev.nedaa.app`.
 - Google Play (Android, GMS): package `dev.nedaa.android`.
 - Huawei AppGallery (Android, HMS): same package, separate `production-hms` build with no Google Mobile Services dependencies.
-- Source: https://github.com/NedaaDevs/nedaa
+- Source: https://github.com/nedaa-app/nedaa
 - Translation: https://translate.nedaa.app (English, Arabic, Malay, Urdu currently shipped; RTL-first design).
 - Support: support@nedaa.app
 
 ## Optional
 
-- [quran-image-generator](https://github.com/NedaaDevs/quran-image-generator): the open-source tool Nedaa uses to render the Madinah Mushaf page images from the King Fahd Complex fonts and a layout database. Reusable by anyone building a Quran reader; inspired by quran/quran.com-images.
-- [Developer guide](https://github.com/NedaaDevs/nedaa/blob/master/docs/DEV-README.md): codebase orientation, build setup (including GMS vs HMS Android variants), native module overview, contribution conventions.
+- [quran-image-generator](https://github.com/nedaa-app/quran-image-generator): the open-source tool Nedaa uses to render the Madinah Mushaf page images from the King Fahd Complex fonts and a layout database. Reusable by anyone building a Quran reader; inspired by quran/quran.com-images.
+- [Developer guide](https://github.com/nedaa-app/nedaa/blob/master/docs/DEV-README.md): codebase orientation, build setup (including GMS vs HMS Android variants), native module overview, contribution conventions.

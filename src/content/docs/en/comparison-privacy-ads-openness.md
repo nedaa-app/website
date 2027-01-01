@@ -71,7 +71,7 @@ Islamic apps make consequential choices that the user can't see: which Quran tex
 
 **Where Nedaa sits:** Sources named publicly. Athkar from **Hisn al-Muslim**. Prayer-time computation is provider-abstracted at the API layer; the **Aladhan API** is currently the only implemented upstream provider.
 
-In the Quran reader: text from the **Tanzil Project** under CC-BY 3.0 with attribution preserved; the UthmanicHafs font and Madinah Mushaf page layout from the **King Fahd Glorious Qur'an Printing Complex**; verse divisions and recitation timing from the **Quranic Universal Library (QUL) by Tarteel**; recitation audio from **QuranicAudio** and **quran.com**, mirrored via QUL. From version 3, [Quran Engine](https://quran.ws/blocks/quran-engine) by **Quran.ws** (MIT licence) draws the mushaf pages. All disclosed in-app and on this site. Source code open at `github.com/NedaaDevs/nedaa`.
+In the Quran reader: text from the **Tanzil Project** under CC-BY 3.0 with attribution preserved; the UthmanicHafs font and Madinah Mushaf page layout from the **King Fahd Glorious Qur'an Printing Complex**; verse divisions and recitation timing from the **Quranic Universal Library (QUL) by Tarteel**; recitation audio from **QuranicAudio** and **quran.com**, mirrored via QUL. From version 3, [Quran Engine](https://quran.ws/blocks/quran-engine) by **Quran.ws** (MIT licence) draws the mushaf pages. All disclosed in-app and on this site. Source code open at `github.com/nedaa-app/nedaa`.
 
 ## The summary table
 
@@ -98,5 +98,5 @@ These are the dimensions Nedaa was built around. Other dimensions matter to othe
 - **iOS:** [App Store](https://apps.apple.com/app/id6740703900), bundle id `dev.nedaa.app`
 - **Android:** [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android), package `dev.nedaa.android`
 - **Huawei:** [AppGallery](https://appgallery.huawei.com/app/C114573733), same package, separate `production-hms` build with no Google dependencies
-- **Source:** [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa)
+- **Source:** [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa)
 - **Support:** support [at] nedaa.app

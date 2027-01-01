@@ -40,7 +40,7 @@ export default {
       },
       distribution: {
         '@type': 'DataDownload',
-        contentUrl: 'https://github.com/NedaaDevs/nedaa',
+        contentUrl: 'https://github.com/nedaa-app/nedaa',
         encodingFormat: 'application/vnd.sqlite3',
       },
       variableMeasured: ['Categories: 132', 'Supplications: 267'],

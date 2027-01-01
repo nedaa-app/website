@@ -55,4 +55,4 @@ The standard touch target is 44 points, and 56 points in the tab bar. You can tu
 
 ## Tell us what is missing
 
-If something in Nedaa is hard to use with a screen reader, a switch or large text, tell us. Write to support [at] nedaa.app or open an issue at [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa/issues). Say which phone you use and which screen you were on.
+If something in Nedaa is hard to use with a screen reader, a switch or large text, tell us. Write to support [at] nedaa.app or open an issue at [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa/issues). Say which phone you use and which screen you were on.

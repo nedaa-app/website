@@ -23,7 +23,7 @@ Muslim Pro أكبر تطبيقات الصلاة، وفيه ميزات كثيرة
 | **"البيانات المرتبطة بك" كما يعلنها التطبيق في App Store** | الموقع ومعلومات الاتصال ومحتوى المستخدم والمعرّفات، ومن أغراضها المعلنة إعلانات شركات أخرى | لا شيء |
 | **بيانات تُجمع ولا تُربط بك** | الموقع الدقيق وبيانات الاستخدام وبيانات التشخيص | موقع تقريبي |
 | **دقة الموقع** | دقيق وتقريبي | تقريبي فقط |
-| **الشيفرة المصدرية** | غير منشورة | منشورة برخصة GPL-3.0 على [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa) |
+| **الشيفرة المصدرية** | غير منشورة | منشورة برخصة GPL-3.0 على [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa) |
 
 الأسعار وبيانات الخصوصية منقولة من apps.apple.com في يوليو 2026. كل مطوّر يكتب بيان الخصوصية لتطبيقه بنفسه، وقد يغيّره، فراجع صفحة التطبيق في المتجر لترى آخر ما فيها.
 
@@ -73,7 +73,7 @@ Muslim Pro أكبر تطبيقات الصلاة، وفيه ميزات كثيرة
 
 - **آيفون:** [App Store](https://apps.apple.com/app/id6740703900)
 - **أندرويد:** [Google Play](https://play.google.com/store/apps/details?id=dev.nedaa.android) · [Huawei AppGallery](https://appgallery.huawei.com/app/C114573733)
-- **الشيفرة المصدرية:** [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa)
+- **الشيفرة المصدرية:** [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa)
 
 ## المصادر
 

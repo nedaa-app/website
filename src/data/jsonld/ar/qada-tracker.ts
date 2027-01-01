@@ -61,7 +61,7 @@ export default {
           name: 'هل التطبيق مجاني؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'نعم، مجاني كله: لا إعلانات ولا اشتراك ولا نسخة مدفوعة. وهو مفتوح المصدر على github.com/NedaaDevs/nedaa.',
+            text: 'نعم، مجاني كله: لا إعلانات ولا اشتراك ولا نسخة مدفوعة. وهو مفتوح المصدر على github.com/nedaa-app/nedaa.',
           },
         },
       ],

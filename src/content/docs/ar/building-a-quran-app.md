@@ -83,7 +83,7 @@ description: أكثر تطبيقات المصحف الجادّة تعرض الص
 
 وإذا كنت تصنع الصور للطباعة فلا تهمّك هذه الفوائد. ارسم الدوائر داخل الصورة.
 
-أداتنا هي [NedaaDevs/quran-image-generator](https://github.com/NedaaDevs/quran-image-generator). كتبناها بلغة TypeScript، وتعمل على Bun مع SQLite ومكتبة للرسم. الأداة الأصلية مكتوبة بلغة Perl مع MySQL و GD. وبهذا أبقيناها مع أدوات بناء التطبيق في مكان واحد. وتصنع النوعين: صور الصفحات `pages/001..604.png`، وصور السطور `lines/{page}/001..015.png`، وهي 15 صورة لكل صفحة.
+أداتنا هي [nedaa-app/quran-image-generator](https://github.com/nedaa-app/quran-image-generator). كتبناها بلغة TypeScript، وتعمل على Bun مع SQLite ومكتبة للرسم. الأداة الأصلية مكتوبة بلغة Perl مع MySQL و GD. وبهذا أبقيناها مع أدوات بناء التطبيق في مكان واحد. وتصنع النوعين: صور الصفحات `pages/001..604.png`، وصور السطور `lines/{page}/001..015.png`، وهي 15 صورة لكل صفحة.
 
 ## البحث: احذف التشكيل
 
@@ -130,6 +130,6 @@ description: أكثر تطبيقات المصحف الجادّة تعرض الص
 ## ابدأ من هنا
 
 - [Quran Engine](https://quran.ws/blocks/quran-engine): لرسم الصفحات دون صور.
-- [quran-image-generator](https://github.com/NedaaDevs/quran-image-generator): لصنع صور الصفحات والسطور.
+- [quran-image-generator](https://github.com/nedaa-app/quran-image-generator): لصنع صور الصفحات والسطور.
 - [لماذا تعرض تطبيقات المصحف الصفحة صورة؟](/ar/docs/islamic-typography): الشرح الكامل لمسألة الخط والصورة.
-- [github.com/NedaaDevs/nedaa](https://github.com/NedaaDevs/nedaa): شيفرة مصحف نِداء المصدرية، إذا أردت أن ترى كيف بُني ما شرحناه.
+- [github.com/nedaa-app/nedaa](https://github.com/nedaa-app/nedaa): شيفرة مصحف نِداء المصدرية، إذا أردت أن ترى كيف بُني ما شرحناه.
