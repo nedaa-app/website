@@ -66,6 +66,13 @@ html {
   z-index: 2;
 }
 
+/* With Posts in it, the English menu needs 568px to stay on the brand's line. */
+@media (max-width: 36rem) {
+  .site-nav-wider {
+    display: none;
+  }
+}
+
 @media (max-width: 30rem) {
   /* Keeps the longest language name, Bahasa Melayu, on the brand's line. */
   .nedaa-header--plain,

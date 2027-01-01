@@ -1,5 +1,6 @@
 ---
 import { siteLocale, useTranslations, useTranslatedPath, languages, dirFor, localesFor, stripLocale } from '@/i18n/utils';
+import { hasPosts } from '@/lib/posts';
 
 type Props = { home?: boolean };
 const { home = false } = Astro.props;
@@ -20,8 +21,9 @@ const current = Astro.url.pathname;
 const links = home
   ? []
   : [
-      { href: path('/docs'), label: t('nav.docs'), wide: false },
-      { href: path('/download'), label: t('nav.download'), wide: true },
+      { href: path('/docs'), label: t('nav.docs'), only: undefined },
+      ...(hasPosts(lang) ? [{ href: path('/posts'), label: t('nav.posts'), only: 'wider' }] : []),
+      { href: path('/download'), label: t('nav.download'), only: 'wide' },
     ];
 ---
 
@@ -31,7 +33,7 @@ const links = home
     {
       links.map((l) => (
         <a
-          class:list={['nedaa-link nedaa-link--quiet', l.wide && 'site-nav-wide']}
+          class:list={['nedaa-link nedaa-link--quiet', l.only && `site-nav-${l.only}`]}
           href={l.href}
           aria-current={current.startsWith(l.href) ? 'page' : undefined}
         >
