@@ -141,7 +141,7 @@ export default {
   "dl.ios.b3": "رمضان کے لیے سحری اور افطار کے ویجٹس",
   "dl.gp.name": "Google Play",
   "dl.gp.cta": "Google Play سے حاصل کریں",
-  "dl.gp.req": "Android 9.0+ · Google سروسز",
+  "dl.gp.req": "Android 7.0+ · Google سروسز",
   "dl.gp.b1": "فورگراؤنڈ سروس کے ذریعے فجر کا الارم",
   "dl.gp.b2": "ہوم اسکرین ویجٹس",
   "dl.gp.b3": "اپنی پسند کی اذان کی آواز",

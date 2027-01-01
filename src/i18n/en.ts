@@ -152,7 +152,7 @@ export default {
   "dl.ios.b3": "Ramadan Suhoor / Iftar widgets",
   "dl.gp.name": "Google Play",
   "dl.gp.cta": "Get it on Google Play",
-  "dl.gp.req": "Android 9.0+ · Google Services",
+  "dl.gp.req": "Android 7.0+ · Google Services",
   "dl.gp.b1": "Foreground-service Fajr alarm",
   "dl.gp.b2": "Home-screen widgets",
   "dl.gp.b3": "Custom Athan audio",

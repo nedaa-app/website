@@ -143,7 +143,7 @@ export default {
   "dl.ios.b3": "Widget sahur dan berbuka puasa untuk Ramadan",
   "dl.gp.name": "Google Play",
   "dl.gp.cta": "Dapatkan di Google Play",
-  "dl.gp.req": "Android 9.0+ · Perkhidmatan Google",
+  "dl.gp.req": "Android 7.0+ · Perkhidmatan Google",
   "dl.gp.b1": "Penggera Subuh dengan perkhidmatan latar depan",
   "dl.gp.b2": "Widget skrin utama",
   "dl.gp.b3": "Audio Azan pilihan sendiri",
