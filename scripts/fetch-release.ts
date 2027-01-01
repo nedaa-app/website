@@ -25,6 +25,8 @@ export type Release = {
   iosUrl: string;
   androidUrl: string;
   huaweiUrl: string;
+  /** False when the lookup failed: the values are older or hard-coded. */
+  fromLookup: boolean;
   fetchedAt: string;
 };
 
@@ -37,6 +39,7 @@ const FALLBACK: Release = {
   iosUrl: 'https://apps.apple.com/app/id6740703900',
   androidUrl: `https://play.google.com/store/apps/details?id=${ANDROID_PACKAGE}`,
   huaweiUrl: `https://appgallery.huawei.com/app/${HUAWEI_APP_ID}`,
+  fromLookup: false,
   fetchedAt: new Date().toISOString(),
 };
 
@@ -63,11 +66,12 @@ const main = async () => {
       iosUrl: i.trackViewUrl,
       androidUrl: `https://play.google.com/store/apps/details?id=${ANDROID_PACKAGE}`,
       huaweiUrl: `https://appgallery.huawei.com/app/${HUAWEI_APP_ID}`,
+      fromLookup: true,
       fetchedAt: new Date().toISOString(),
     };
   } else {
     const existing = await readExisting();
-    out = existing ?? FALLBACK;
+    out = { ...(existing ?? FALLBACK), fromLookup: false };
     console.warn(
       '[fetch-release] iTunes Lookup failed:',
       lookup.error.kind,
