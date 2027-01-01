@@ -3,7 +3,6 @@ import Layout from '@/layouts/Layout.astro';
 import Sky from '@/components/home/Sky.astro';
 import Skyline from '@/components/home/Skyline.astro';
 import Stars from '@/components/home/Stars.astro';
-import ReleaseNote from '@/components/home/ReleaseNote.astro';
 import Feature from '@/components/home/Feature.astro';
 import Screens from '@/components/home/Screens.astro';
 import LanguageList from '@/components/LanguageList.astro';
@@ -63,7 +62,6 @@ const stores = [
         <div class="nedaa-horizon__row" data-rise-now style="--i:2">
           <a class="nedaa-button nedaa-button--lg" href="#get">{t('home.cta')}</a>
         </div>
-        <ReleaseNote text={t('home.release.note')} />
       </div>
       <Skyline />
     </section>
@@ -215,7 +213,6 @@ const stores = [
       <Stars />
       <div class="nedaa-horizon__copy">
         <h2 class="nedaa-horizon__headline" id="h-get" data-rise>{t('home.get.title')}</h2>
-        <ReleaseNote text={t('home.release.note')} />
         <div class="nedaa-horizon__row site-stores" data-rise>
           {
             stores.map((s) => (

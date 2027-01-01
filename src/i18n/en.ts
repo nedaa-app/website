@@ -22,8 +22,6 @@ export default {
   "home.cta": "Get Nedaa",
   "home.hero.lede":
     "Nedaa is a free, open-source prayer times app for iPhone, Android and Huawei, with no ads, no account and no tracking.",
-  "home.release.note":
-    "This page shows Nedaa 3, which arrives on 1\u00a0January\u00a02027, in\u00a0sha\u00a0Allah. Until then, the stores have version\u00a02.",
   "home.alarm.title": "A real alarm. Not a notification.",
   "home.alarm.text":
     "It rings like your clock alarm and keeps ringing until you stop it.",
