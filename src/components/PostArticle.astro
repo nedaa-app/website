@@ -1,0 +1,46 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import { siteLocale, useTranslations, useTranslatedPath } from '@/i18n/utils';
+import { render } from 'astro:content';
+import type { Post } from '@/lib/posts';
+import DocDate from '@/components/DocDate.astro';
+import { postJsonLd } from '@/data/jsonld';
+
+type Props = { entry: Post };
+const { entry } = Astro.props;
+const { title, description, date, last_updated: updated, published } = entry.data;
+
+const lang = siteLocale(Astro.currentLocale);
+const t = useTranslations(lang);
+const path = useTranslatedPath(lang);
+const url = new URL(`${Astro.url.pathname.replace(/\/$/, '')}/`, Astro.site).toString();
+const jsonLd = postJsonLd(lang, { url, title, description, date, updated });
+const { Content } = await render(entry);
+---
+
+<Layout title={title} description={description} locale={lang} jsonLd={jsonLd} noindex={!published}>
+  <main id="main" class="site-page">
+    <a class="nedaa-link site-back" href={path('/posts')}>{t('posts.back')}</a>
+    <div class="site-read">
+      <article class="nedaa-prose">
+        {!published && <p class="site-page__meta" lang="en">Draft, not published</p>}
+        <p class="site-page__meta">
+          <DocDate date={date} lang={lang} />
+        </p>
+        <h1 class="site-page__title">{title}</h1>
+        <hr />
+        <Content />
+        {
+          updated && (
+            <>
+              <hr />
+              <p class="site-page__meta">
+                {t('docs.updated')}: <DocDate date={updated} lang={lang} />
+              </p>
+            </>
+          )
+        }
+      </article>
+    </div>
+  </main>
+</Layout>

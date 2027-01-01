@@ -1,0 +1,37 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import { siteLocale, pageTitle, useTranslatedPath, useTranslations } from '@/i18n/utils';
+import { postMeta, type Post } from '@/lib/posts';
+import DocDate from '@/components/DocDate.astro';
+
+type Props = { posts: Post[] };
+const { posts } = Astro.props;
+
+const lang = siteLocale(Astro.currentLocale);
+const t = useTranslations(lang);
+const path = useTranslatedPath(lang);
+---
+
+<Layout title={pageTitle(lang, t('posts.title'))} description={t('meta.posts')} locale={lang}>
+  <main id="main" class="site-page">
+    <h1 class="site-page__title">{t('posts.title')}</h1>
+    <p class="site-page__lead">{t('posts.lead')}</p>
+
+    <ul class="site-list">
+      {
+        posts.map((post) => (
+          <li>
+            <h2>
+              <a href={path(`/posts/${postMeta(post).slug}`)}>{post.data.title}</a>
+            </h2>
+            <p>{post.data.description}</p>
+            {!post.data.published && <p class="site-page__meta" lang="en">Draft, not published</p>}
+            <p class="site-page__meta">
+              <DocDate date={post.data.date} lang={lang} />
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </main>
+</Layout>

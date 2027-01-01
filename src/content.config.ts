@@ -19,4 +19,17 @@ const docs = defineCollection({
   }),
 });
 
-export const collections = { docs };
+const posts = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    /** A post goes out with the owner's yes, one post at a time. */
+    published: z.boolean().default(false),
+    /** The day it was published; a correction afterwards goes in `last_updated`. */
+    date: z.coerce.date(),
+    last_updated: z.coerce.date().optional(),
+  }),
+});
+
+export const collections = { docs, posts };

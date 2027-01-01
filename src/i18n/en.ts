@@ -17,6 +17,8 @@ export default {
     "Nedaa needs no account and shows no ads. See what the app collects and what it doesn't, why it asks for each permission, and what happens if you say no.",
   "meta.docs":
     "Guides to how Nedaa works: prayer-time calculation, the Fajr alarm, the Quran reader, Athkar, the Qada tracker and accessibility, with comparisons to other Islamic apps.",
+  "meta.posts":
+    "Dated posts from the Nedaa team. Each one answers a question about prayer times, the Quran, Ramadan or the app.",
   "home.cta": "Get Nedaa",
   "home.hero.lede":
     "Nedaa is a free, open-source prayer times app for iPhone, Android and Huawei, with no ads, no account and no tracking.",
@@ -114,6 +116,7 @@ export default {
   "nav.download": "Download",
   "nav.support": "Support",
   "nav.docs": "Docs",
+  "nav.posts": "Posts",
   "nav.stance": "Privacy stance",
   "dl.redirect.notice": "Opening {store} in 1 second…",
   "dl.redirect.cancel": "Cancel",
@@ -257,6 +260,9 @@ export default {
   "docs.back": "All docs",
   "docs.contents": "On this page",
   "docs.updated": "Last updated",
+  "posts.title": "Posts",
+  "posts.lead": "Each post answers one question and shows the date we wrote it.",
+  "posts.back": "All posts",
   // stub pages
   "stub.open.title": "Read the code, file an issue, translate a string.",
   "stub.open.body":

@@ -6,7 +6,7 @@ import { appIdentity, ORG_ID } from '../src/data/jsonld/app';
 // Fails the build when structured data drifts from the page, its other-language copy, or the shared app entry.
 
 const DIST = 'dist';
-const ARTICLES = new Set(['Article', 'TechArticle']);
+const ARTICLES = new Set(['Article', 'TechArticle', 'BlogPosting']);
 
 type Node = Record<string, unknown>;
 type Page = { path: string; lang: string; canonical: string; graph: Node[] };
@@ -68,7 +68,7 @@ const shape = (page: Page) =>
 
 const checkTwins = (pages: Map<string, Page>) => {
   for (const [path, page] of pages) {
-    if (!path.startsWith('/docs/')) continue;
+    if (!/^\/(docs|posts)\//.test(path)) continue;
     const twin = pages.get(`/ar${path}`);
     if (!twin) continue;
     if (!isDeepStrictEqual(shape(page), shape(twin)))

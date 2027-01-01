@@ -1,4 +1,5 @@
 import type { Locale } from '@/i18n/types';
+import { isoDay } from '@/lib/format';
 import { ORG_ID, organization } from './app';
 import prayerTimes from './prayer-times';
 import prayerAlarm from './prayer-alarm';
@@ -88,7 +89,7 @@ export const docJsonLd = (lang: Locale, slug: string, page: Page) => {
       url: page.url,
       mainEntityOfPage: { '@type': 'WebPage', '@id': page.url },
       inLanguage: lang,
-      ...(page.updated && { dateModified: page.updated.toISOString().slice(0, 10) }),
+      ...(page.updated && { dateModified: isoDay(page.updated) }),
       author: { '@id': ORG_ID },
       publisher: { '@id': ORG_ID },
     };
@@ -96,3 +97,25 @@ export const docJsonLd = (lang: Locale, slug: string, page: Page) => {
 
   return { ...block, '@graph': graph.some(isArticle) ? [organization, ...graph] : graph };
 };
+
+type Post = Page & { title: string; description: string; date: Date };
+
+// A post has no block of its own: its front matter says everything the block needs.
+export const postJsonLd = (lang: Locale, post: Post) => ({
+  '@context': 'https://schema.org',
+  '@graph': [
+    organization,
+    {
+      '@type': 'BlogPosting',
+      headline: post.title,
+      description: post.description,
+      url: post.url,
+      mainEntityOfPage: { '@type': 'WebPage', '@id': post.url },
+      inLanguage: lang,
+      datePublished: isoDay(post.date),
+      dateModified: isoDay(post.updated ?? post.date),
+      author: { '@id': ORG_ID },
+      publisher: { '@id': ORG_ID },
+    },
+  ],
+});

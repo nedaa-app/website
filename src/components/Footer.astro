@@ -9,6 +9,7 @@ import {
   stripLocale,
 } from '@/i18n/utils';
 import { CROWDIN_URL } from '@/lib/links';
+import { hasPosts } from '@/lib/posts';
 
 const lang = siteLocale(Astro.currentLocale);
 const t = useTranslations(lang);
@@ -16,6 +17,7 @@ const path = useTranslatedPath(lang);
 
 const links = [
   { href: path('/docs'), label: t('nav.docs') },
+  ...(hasPosts(lang) ? [{ href: path('/posts'), label: t('nav.posts') }] : []),
   { href: path('/download'), label: t('nav.download') },
   { href: path('/privacy'), label: t('nav.privacy') },
   { href: path('/privacy-stance'), label: t('nav.stance') },

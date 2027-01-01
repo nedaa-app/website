@@ -1,0 +1,12 @@
+---
+import PostArticle from '@/components/PostArticle.astro';
+import PostsIndex from '@/components/PostsIndex.astro';
+import { postPaths, type PostsProps } from '@/lib/posts';
+
+export const getStaticPaths = () => postPaths('en');
+
+type Props = PostsProps;
+const props = Astro.props;
+---
+
+{'entry' in props ? <PostArticle entry={props.entry} /> : <PostsIndex posts={props.posts} />}

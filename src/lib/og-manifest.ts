@@ -37,33 +37,38 @@ const PAGES: PageDef[] = [
 // The privacy policy's h1 lives in its page, not in i18n.
 const PRIVACY: Partial<Record<OgLocale, string>> = { en: 'Privacy Policy', ar: 'سياسة الخصوصية' };
 
-// gen-og.ts runs outside Astro, so docs titles come from the files.
-const DOCS_DIR = resolve(process.cwd(), 'src/content/docs');
+// gen-og.ts runs outside Astro, so the titles of docs and posts come from the files.
+const CONTENT_DIR = resolve(process.cwd(), 'src/content');
+const SECTIONS: { dir: string; label: Key }[] = [
+  { dir: 'docs', label: 'nav.docs' },
+  { dir: 'posts', label: 'nav.posts' },
+];
 const frontmatter = (file: string, field: string): string | undefined => {
   const head = readFileSync(file, 'utf8').split(/^---$/m)[1] ?? '';
   const raw = head.match(new RegExp(`^${field}:\\s*(.+)$`, 'm'))?.[1]?.trim();
   return raw?.replace(/^(["'])(.*)\1$/, '$2');
 };
-const docs = (locale: OgLocale): OgEntry[] => {
-  let files: string[];
-  try {
-    files = readdirSync(resolve(DOCS_DIR, locale)).filter((f) => f.endsWith('.md'));
-  } catch {
-    return [];
-  }
-  return files.flatMap((f) => {
-    const file = resolve(DOCS_DIR, locale, f);
-    const title = frontmatter(file, 'title');
-    if (!title || frontmatter(file, 'published') === 'false') return [];
-    return [{
-      slug: `${locale}/docs/${f.replace(/\.md$/, '')}`,
-      locale,
-      theme: 'light' as const,
-      section: STRINGS[locale]['nav.docs'],
-      title,
-    }];
+const written = (locale: OgLocale): OgEntry[] =>
+  SECTIONS.flatMap(({ dir, label }) => {
+    let files: string[];
+    try {
+      files = readdirSync(resolve(CONTENT_DIR, dir, locale)).filter((f) => f.endsWith('.md'));
+    } catch {
+      return [];
+    }
+    return files.flatMap((f) => {
+      const file = resolve(CONTENT_DIR, dir, locale, f);
+      const title = frontmatter(file, 'title');
+      if (!title || frontmatter(file, 'published') !== 'true') return [];
+      return [{
+        slug: `${locale}/${dir}/${f.replace(/\.md$/, '')}`,
+        locale,
+        theme: 'light' as const,
+        section: STRINGS[locale][label],
+        title,
+      }];
+    });
   });
-};
 
 const buildEntries = (): OgEntry[] =>
   LOCALES.flatMap((locale) => {
@@ -78,7 +83,7 @@ const buildEntries = (): OgEntry[] =>
     }));
     const privacy = PRIVACY[locale];
     if (privacy) pages.push({ slug: `${locale}/privacy`, locale, theme: 'light', title: privacy });
-    return [...pages, ...docs(locale)];
+    return [...pages, ...written(locale)];
   });
 
 export const OG_MANIFEST: OgEntry[] = buildEntries();

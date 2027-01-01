@@ -1,6 +1,6 @@
-/** Docs and the privacy policy are written per language; these have them. */
+/** Docs, posts and the privacy policy are written per language; these have them. */
 export const FULL_LOCALES = ['en', 'ar'] as const;
-export const PARTIAL_ROUTE = /^\/(docs(\/.*)?|privacy)\/?$/;
+export const PARTIAL_ROUTE = /^\/((docs|posts)(\/.*)?|privacy)\/?$/;
 
 /** A page in a language that only has it through the i18n fallback redirect. */
 export const isFallbackPath = (pathname: string): boolean => {
