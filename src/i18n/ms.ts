@@ -133,7 +133,7 @@ export default {
   "dl.title": "Aplikasi yang sama,",
   "dl.title2": "tiga gedung aplikasi.",
   "dl.lead":
-    "Pilih platform anda. Ketiga-tiganya kami layan sama rata, termasuk peranti Huawei yang tidak dapat menggunakan Perkhidmatan Google.",
+    "Nedaa ialah aplikasi waktu solat percuma untuk iPhone, Android dan Huawei. Pilih platform anda. Ketiga-tiganya kami layan sama rata, termasuk peranti Huawei yang tidak dapat menggunakan Perkhidmatan Google.",
   "dl.ios.name": "App Store",
   "dl.ios.cta": "Muat turun di App Store",
   "dl.ios.req": "iPhone, iPad",
@@ -233,7 +233,7 @@ export default {
   // open source and support pages
   "stub.open.title": "Baca kod, laporkan isu, terjemah satu rentetan.",
   "stub.open.body":
-    "Nedaa dibangunkan secara terbuka di GitHub. Repositori, panduan menyumbang dan penjejak isu dipautkan di bawah.",
+    "Nedaa ialah aplikasi waktu solat percuma, dan kod sumbernya terbuka di GitHub. Repositori, panduan menyumbang dan penjejak isu dipautkan di bawah.",
   "stub.support.title": "E-mel kami. Kami akan membalas.",
   "stub.support.body":
     "Untuk soalan tentang pengiraan waktu solat, penggera, terjemahan atau apa-apa sahaja, hubungi kami melalui e-mel atau buka isu di GitHub.",

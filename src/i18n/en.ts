@@ -142,7 +142,7 @@ export default {
   "dl.title": "Same app,",
   "dl.title2": "three stores.",
   "dl.lead":
-    "Pick your platform. We treat all three as first-class, including Huawei devices that can’t use Google Services.",
+    "Nedaa is a free prayer times app for iPhone, Android and Huawei. Pick your platform. We treat all three as first-class, including Huawei devices that can’t use Google Services.",
   "dl.ios.name": "App Store",
   "dl.ios.cta": "Download on the App Store",
   "dl.ios.req": "iPhone, iPad",
@@ -266,7 +266,7 @@ export default {
   // stub pages
   "stub.open.title": "Read the code, file an issue, translate a string.",
   "stub.open.body":
-    "Nedaa lives openly on GitHub. The repository, contribution guide, and issue tracker are linked below.",
+    "Nedaa is a free prayer times app, and its code is open on GitHub. The repository, contribution guide, and issue tracker are linked below.",
   "stub.support.title": "Email us. We answer.",
   "stub.support.body":
     "For questions about prayer-time calculation, alarms, translations, or anything else, reach out by email or open an issue on GitHub.",
