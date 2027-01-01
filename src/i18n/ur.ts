@@ -9,8 +9,10 @@ export default {
   "home.hero.line1": "ہر مسلمان کے لیے ایک ایپ،",
   "home.hero.line2": "ویسی جیسی ہونی چاہیے۔",
   // page descriptions
+  "meta.open.title": "نِداء کا سورس کوڈ — GitHub پر نماز کے اوقات کی اوپن سورس ایپ",
   "meta.open":
     "نِداء کا سورس کوڈ GitHub پر کھلا ہے۔ یہاں ریپوزٹری، تعاون کی رہنمائی اور مسائل کی فہرست ملے گی، اور ایپ کے ترجمے میں مدد کا طریقہ بھی۔",
+  "meta.download.title": "نِداء ڈاؤن لوڈ کریں — آئی فون، اینڈرائیڈ اور ہواوے کے لیے نماز کے اوقات کی مفت ایپ",
   "meta.download":
     "نِداء App Store، Google Play یا Huawei AppGallery سے ڈاؤن لوڈ کریں۔ دیکھیں کہ ہر ورژن کو کیا درکار ہے اور Huawei والا بلڈ Google سروسز کے بغیر کیسے چلتا ہے۔",
   "meta.support":

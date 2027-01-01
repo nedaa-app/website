@@ -9,8 +9,10 @@ export default {
   "home.hero.line1": "Aplikasi untuk setiap Muslim,",
   "home.hero.line2": "dibina sebagaimana sepatutnya.",
   // page descriptions
+  "meta.open.title": "Kod sumber Nedaa — Aplikasi waktu solat bersumber terbuka di GitHub",
   "meta.open":
     "Kod sumber Nedaa terbuka di GitHub. Dapatkan repositori, panduan menyumbang dan penjejak isu, atau bantu terjemah aplikasi ini.",
+  "meta.download.title": "Muat turun Nedaa — Aplikasi waktu solat percuma untuk iPhone, Android dan Huawei",
   "meta.download":
     "Muat turun Nedaa dari App Store, Google Play atau Huawei AppGallery. Lihat keperluan setiap versi dan cara binaan Huawei berfungsi tanpa Perkhidmatan Google.",
   "meta.support":

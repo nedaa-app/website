@@ -7,8 +7,10 @@ export default {
   "home.hero.line1": "An app for every Muslim,",
   "home.hero.line2": "made as it should be.",
   // page descriptions
+  "meta.open.title": "Nedaa source code — Open-source prayer times app on GitHub",
   "meta.open":
     "Nedaa's source code is on GitHub. Find the repository, the contribution guide and the issue tracker, or help translate the app.",
+  "meta.download.title": "Download Nedaa — Free prayer times app for iPhone, Android and Huawei",
   "meta.download":
     "Get Nedaa from the App Store, Google Play or Huawei AppGallery. See what each version needs, and how the Huawei build runs without Google services.",
   "meta.support":
