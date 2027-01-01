@@ -112,6 +112,7 @@ export default {
   "nav.download": "ڈاؤن لوڈ",
   "nav.support": "معاونت",
   "nav.docs": "دستاویزات",
+  "nav.about": "نِداء کے بارے میں",
   "nav.stance": "رازداری پر ہمارا موقف",
   "dl.redirect.notice": "{store} ایک سیکنڈ میں کھل رہا ہے…",
   "dl.redirect.cancel": "منسوخ کریں",

@@ -1,0 +1,90 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import DocDate from '@/components/DocDate.astro';
+import { siteLocale, useTranslations } from '@/i18n/utils';
+import { aboutJsonLd, type AboutQuestion } from '@/data/jsonld/about';
+
+type Fact = { label: string; value: string; href?: string };
+type Props = {
+  title: string;
+  description: string;
+  heading: string;
+  lead: string;
+  factsTitle: string;
+  facts: Fact[];
+  questions: AboutQuestion[];
+  updated: Date;
+};
+
+const { title, description, heading, lead, factsTitle, facts, questions, updated } = Astro.props;
+const lang = siteLocale(Astro.currentLocale);
+const t = useTranslations(lang);
+const url = new URL(`${Astro.url.pathname.replace(/\/$/, '')}/`, Astro.site).toString();
+const jsonLd = aboutJsonLd(lang, { url, title, description, updated, questions });
+const external = (href: string) => href.startsWith('http');
+---
+
+<Layout title={title} description={description} locale={lang} jsonLd={jsonLd}>
+  <main id="main" class="site-page">
+    <article class="nedaa-prose">
+      <header>
+        <p class="site-page__meta">{t('docs.updated')} · <DocDate date={updated} lang={lang} /></p>
+        <h1 class="site-page__title">{heading}</h1>
+        <p class="site-page__lead">{lead}</p>
+      </header>
+      <hr />
+
+      <h2 id="facts">{factsTitle}</h2>
+      <table>
+        <tbody>
+          {
+            facts.map((fact) => (
+              <tr>
+                <th scope="row">{fact.label}</th>
+                <td>
+                  {fact.href ? (
+                    <a href={fact.href} rel="noopener noreferrer">
+                      {fact.value}
+                    </a>
+                  ) : (
+                    fact.value
+                  )}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+
+      {
+        questions.map(({ id, q, a, list, links }) => (
+          <section>
+            <h2 id={id}>{q}</h2>
+            {a.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+            {list && (
+              <ul>
+                {list.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            )}
+            {links && (
+              <p>
+                {links.map((link, i) => (
+                  <>
+                    {i > 0 && <span aria-hidden="true"> · </span>}
+                    <a href={link.href} rel={external(link.href) ? 'noopener noreferrer' : undefined}>
+                      {link.label}
+                    </a>
+                  </>
+                ))}
+              </p>
+            )}
+          </section>
+        ))
+      }
+    </article>
+  </main>
+</Layout>

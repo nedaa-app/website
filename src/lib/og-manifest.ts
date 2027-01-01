@@ -34,8 +34,9 @@ const PAGES: PageDef[] = [
   { slug: 'privacy-stance', theme: 'dark', section: 'nav.stance', title: 'pp.title', subtitle: 'pp.title2' },
 ];
 
-// The privacy policy's h1 lives in its page, not in i18n.
+// These two pages keep their h1 in the page, not in i18n.
 const PRIVACY: Partial<Record<OgLocale, string>> = { en: 'Privacy Policy', ar: 'سياسة الخصوصية' };
+const ABOUT: Partial<Record<OgLocale, string>> = { en: 'About Nedaa', ar: 'عن نِداء' };
 
 // gen-og.ts runs outside Astro, so the titles of docs and posts come from the files.
 const CONTENT_DIR = resolve(process.cwd(), 'src/content');
@@ -83,6 +84,8 @@ const buildEntries = (): OgEntry[] =>
     }));
     const privacy = PRIVACY[locale];
     if (privacy) pages.push({ slug: `${locale}/privacy`, locale, theme: 'light', title: privacy });
+    const about = ABOUT[locale];
+    if (about) pages.push({ slug: `${locale}/about`, locale, theme: 'light', title: about });
     return [...pages, ...written(locale)];
   });
 

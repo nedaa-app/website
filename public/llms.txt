@@ -53,6 +53,7 @@ The home page and four site pages also exist in Malay under `/ms/` and in Urdu u
 
 ## Site pages
 
+- [About Nedaa](https://nedaa.app/about/) ([AR](https://nedaa.app/ar/about/)): what Nedaa is, what it costs, which phones and languages it supports, who makes it and where its store pages are, in short answers.
 - [Download](https://nedaa.app/download/) ([AR](https://nedaa.app/ar/download/)): the App Store, Google Play and Huawei AppGallery links, with the current version.
 - [Privacy policy](https://nedaa.app/privacy/) ([AR](https://nedaa.app/ar/privacy/)): what the app stores on the device, what may reach the servers and when.
 - [Privacy stance](https://nedaa.app/privacy-stance/) ([AR](https://nedaa.app/ar/privacy-stance/)): each permission the app asks for, why, and what happens if you decline.

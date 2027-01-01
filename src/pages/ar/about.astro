@@ -1,0 +1,157 @@
+---
+import AboutArticle from '@/components/AboutArticle.astro';
+import release from '@/data/release.json';
+import gh from '@/data/github.json';
+import { appStore } from '@/data/jsonld/app';
+import type { AboutQuestion } from '@/data/jsonld/about';
+import { storeRelease } from '@/lib/release';
+import { siteLocale, useTranslations, useTranslatedPath } from '@/i18n/utils';
+
+const lang = siteLocale(Astro.currentLocale);
+const t = useTranslations(lang);
+const path = useTranslatedPath(lang);
+
+const UPDATED = new Date('2027-01-02');
+const repo = `https://github.com/${gh.fullName}`;
+const exodus = 'https://reports.exodus-privacy.eu.org/en/reports/dev.nedaa.android/latest/';
+// A failed lookup leaves old numbers in the data, so the page prints none.
+const store = storeRelease();
+const day = new Intl.DateTimeFormat('ar-u-ca-gregory-nu-latn', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const part = store && Object.fromEntries(day.formatToParts(new Date(store.releaseDate)).map((p) => [p.type, p.value]));
+const released = part ? `${part.day} ${part.month} ${part.year}` : '';
+const iosNote = store ? ` (iOS ${store.minimumOsVersion} أو أحدث)` : '';
+const iosNeeds = store ? ` بنظام iOS ${store.minimumOsVersion} أو أحدث` : '';
+const version = store ? `${store.version} في App Store، صدر في ${released}` : '';
+const latest = store ? ` أحدث إصدار في App Store هو ${store.version}، وصدر في ${released}.` : '';
+
+const facts = [
+  { label: 'الاسم', value: 'نِداء (بالإنجليزية: Nedaa)' },
+  { label: 'النوع', value: 'تطبيق لمواقيت الصلاة، فيه منبّه للفجر ومصحف وأذكار يومية' },
+  { label: 'السعر', value: 'مجاني، بلا إعلانات ولا مشتريات داخل التطبيق' },
+  { label: 'الأجهزة', value: `آيفون وآيباد${iosNote}، وأندرويد، وهواوي` },
+  { label: 'اللغات', value: 'العربية والإنجليزية والملايوية والأردية' },
+  { label: 'الترخيص', value: 'GPL-3.0' },
+  ...(version ? [{ label: 'الإصدار الحالي', value: version }] : []),
+  { label: 'معرّف App Store', value: String(release.trackId), href: appStore },
+  { label: 'معرّف Google Play', value: 'dev.nedaa.android', href: release.androidUrl },
+  { label: 'معرّف AppGallery', value: 'C114573733', href: release.huaweiUrl },
+  { label: 'الشيفرة المصدرية', value: `github.com/${gh.fullName}`, href: repo },
+];
+
+const questions: AboutQuestion[] = [
+  {
+    id: 'what',
+    q: 'ما هو نِداء؟',
+    a: [
+      'نِداء تطبيق مجاني ومفتوح المصدر، يعرض مواقيت الصلوات الخمس في مكانك ويرفع الأذان عند دخول كل وقت. وفيه أيضًا منبّه لصلاة الفجر، ومصحف، وأذكار يومية، وبوصلة للقبلة.',
+      'يُكتب اسمه بالإنجليزية Nedaa.',
+    ],
+  },
+  {
+    id: 'features',
+    q: 'ماذا يقدّم نِداء؟',
+    a: [],
+    list: [
+      '23 طريقة لحساب مواقيت الصلاة، ويحفظ التطبيق المواقيت في هاتفك فتعمل بلا إنترنت.',
+      'الأذان عند كل صلاة، وتذكير قبله، وتذكير بالإقامة.',
+      'منبّه للفجر يعمل بنظام المنبّهات في هاتفك نفسه، ويحتاج على آيفون إلى iOS 26.1 أو أحدث.',
+      'مصحف المدينة صفحةً بصفحة، مع تلاوة صوتية وتمييز يتابع التلاوة.',
+      'أذكار الصباح والمساء بصوت قارئ، وتضيف إليها أذكارك.',
+      'بوصلة للقبلة، وتقويم هجري معه تحويل التاريخ، ومتابعة قضاء الصيام، ودليل للعمرة.',
+      'أدوات للشاشة الرئيسية وشاشة القفل، ومنها أدوات السحور والإفطار في رمضان.',
+    ],
+    links: [
+      { href: path('/docs/prayer-times'), label: t('home.times.link') },
+      { href: path('/docs/prayer-alarm'), label: t('home.alarm.link') },
+      { href: path('/docs/quran-reader'), label: t('home.quran.link') },
+      { href: path('/docs/athkar'), label: t('home.athkar.link') },
+    ],
+  },
+  {
+    id: 'cost',
+    q: 'هل نِداء مجاني؟',
+    a: [
+      'نعم. نِداء مجاني، بلا إعلانات ولا اشتراك ولا مشتريات داخل التطبيق.',
+      'في 2 يناير 2027 كانت صفحته في App Store تذكر أنه مجاني ولا تذكر أي مشتريات داخل التطبيق، ولم يكن في صفحته على Google Play ما يشير إلى إعلانات أو مشتريات.',
+    ],
+  },
+  {
+    id: 'open-source',
+    q: 'هل نِداء مفتوح المصدر؟',
+    a: [
+      'نعم. شيفرة التطبيق منشورة على GitHub برخصة GPL-3.0، فيمكنك قراءتها، أو بناء التطبيق بنفسك، أو إرسال إصلاح.',
+    ],
+    links: [
+      { href: repo, label: `github.com/${gh.fullName}` },
+      { href: `${repo}/blob/${gh.branch}/.github/CONTRIBUTING.md`, label: t('os.contrib') },
+      { href: path('/open'), label: t('nav.open') },
+    ],
+  },
+  {
+    id: 'privacy',
+    q: 'هل يعرض نِداء إعلانات أو يتتبّعك؟',
+    a: [
+      'لا. نِداء بلا إعلانات ولا حساب ولا تتبّع، ولا يجمع بيانات شخصية.',
+      'فحص موقع Exodus Privacy الإصدار 3.0.1 من تطبيق أندرويد في 1 يناير 2027، ولم يجد فيه أي أداة تتبّع معروفة. وتذكر سياسة الخصوصية كل ما يرسله التطبيق، ومنه الموقع التقريبي الذي يجلب به مواقيت الصلاة.',
+    ],
+    links: [
+      { href: path('/privacy'), label: 'سياسة الخصوصية' },
+      { href: path('/privacy-stance'), label: t('nav.stance') },
+      { href: exodus, label: 'تقرير Exodus Privacy' },
+    ],
+  },
+  {
+    id: 'devices',
+    q: 'ما الأجهزة واللغات التي يدعمها نِداء؟',
+    a: [
+      `يعمل نِداء على آيفون وآيباد${iosNeeds}، وعلى هواتف أندرويد وأجهزته اللوحية، وعلى أجهزة هواوي التي ليس فيها خدمات قوقل.`,
+      'واجهة التطبيق بالعربية والإنجليزية والملايوية والأردية.',
+    ],
+  },
+  {
+    id: 'download',
+    q: 'من أين تنزّل نِداء؟',
+    a: [
+      `نِداء متاح في App Store، وفي Google Play، وفي AppGallery من هواوي.${latest}`,
+    ],
+    links: [
+      { href: appStore, label: 'App Store' },
+      { href: release.androidUrl, label: 'Google Play' },
+      { href: release.huaweiUrl, label: 'AppGallery من هواوي' },
+      { href: path('/download'), label: 'متطلبات كل إصدار' },
+    ],
+  },
+  {
+    id: 'who',
+    q: 'من يطوّر نِداء؟',
+    a: [
+      'تطوّره منظمة nedaa-app على GitHub، وعملها كله علني، ويترجمه متطوعون على منصة Crowdin.',
+      'يعود مستودع الإصدار الأول إلى فبراير 2022، أما التطبيق الحالي فكتابة جديدة بدأت في يناير 2025.',
+    ],
+    links: [
+      { href: 'https://github.com/nedaa-app', label: 'github.com/nedaa-app' },
+      { href: `${path('/')}#translate`, label: t('langs.title') },
+    ],
+  },
+  {
+    id: 'help',
+    q: 'كيف تطلب المساعدة أو تبلّغ عن مشكلة؟',
+    a: ['راسل الدعم بالبريد الإلكتروني، أو أبلِغ عن المشكلة على GitHub. تجد الرابطين في صفحة الدعم.'],
+    links: [
+      { href: path('/support'), label: t('nav.support') },
+      { href: `${repo}/issues`, label: 'متتبّع المشكلات على GitHub' },
+    ],
+  },
+];
+---
+
+<AboutArticle
+  title="عن نِداء — تطبيق مجاني ومفتوح المصدر لمواقيت الصلاة"
+  description="تعرّف على نِداء، تطبيق مواقيت الصلاة المجاني والمفتوح المصدر: ما يقدّمه، والأجهزة التي يعمل عليها، ومن يطوّره، وكيف يتعامل مع بياناتك."
+  heading="عن نِداء"
+  lead="نِداء تطبيق مجاني ومفتوح المصدر لمواقيت الصلاة على آيفون وأندرويد وهواوي، بلا إعلانات ولا حساب ولا تتبّع. تجد هنا المعلومات الأساسية عنه في إجابات قصيرة."
+  factsTitle="نِداء في سطور"
+  facts={facts}
+  questions={questions}
+  updated={UPDATED}
+/>

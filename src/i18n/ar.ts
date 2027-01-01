@@ -108,6 +108,7 @@ export default {
   "nav.download": "تنزيل",
   "nav.support": "الدعم",
   "nav.docs": "الوثائق",
+  "nav.about": "عن نِداء",
   "nav.posts": "المقالات",
   "nav.stance": "موقف الخصوصية",
   "dl.redirect.notice": "سيُفتح {store} بعد ثانية…",

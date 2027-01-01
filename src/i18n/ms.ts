@@ -114,6 +114,7 @@ export default {
   "nav.download": "Muat turun",
   "nav.support": "Sokongan",
   "nav.docs": "Dokumentasi",
+  "nav.about": "Tentang Nedaa",
   "nav.stance": "Pendirian privasi",
   "dl.redirect.notice": "Membuka {store} dalam 1 saat…",
   "dl.redirect.cancel": "Batal",

@@ -116,6 +116,7 @@ export default {
   "nav.download": "Download",
   "nav.support": "Support",
   "nav.docs": "Docs",
+  "nav.about": "About",
   "nav.posts": "Posts",
   "nav.stance": "Privacy stance",
   "dl.redirect.notice": "Opening {store} in 1 second…",

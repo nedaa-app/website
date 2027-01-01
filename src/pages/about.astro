@@ -1,0 +1,157 @@
+---
+import AboutArticle from '@/components/AboutArticle.astro';
+import release from '@/data/release.json';
+import gh from '@/data/github.json';
+import { appStore } from '@/data/jsonld/app';
+import type { AboutQuestion } from '@/data/jsonld/about';
+import { storeRelease } from '@/lib/release';
+import { siteLocale, useTranslations, useTranslatedPath } from '@/i18n/utils';
+
+const lang = siteLocale(Astro.currentLocale);
+const t = useTranslations(lang);
+const path = useTranslatedPath(lang);
+
+const UPDATED = new Date('2027-01-02');
+const repo = `https://github.com/${gh.fullName}`;
+const exodus = 'https://reports.exodus-privacy.eu.org/en/reports/dev.nedaa.android/latest/';
+// A failed lookup leaves old numbers in the data, so the page prints none.
+const store = storeRelease();
+const day = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const iosNote = store ? ` (iOS ${store.minimumOsVersion} or later)` : '';
+const iosNeeds = store ? ` with iOS ${store.minimumOsVersion} or later` : '';
+const version = store ? `${store.version} on the App Store, released ${day.format(new Date(store.releaseDate))}` : '';
+const latest = store
+  ? ` The latest App Store version is ${store.version}, released on ${day.format(new Date(store.releaseDate))}.`
+  : '';
+
+const facts = [
+  { label: 'Name', value: 'Nedaa (Arabic: نِداء, "call")' },
+  { label: 'Type', value: 'Prayer times app with a Fajr alarm, a Quran reader and daily athkar' },
+  { label: 'Price', value: 'Free, with no ads and no in-app purchases' },
+  { label: 'Platforms', value: `iPhone and iPad${iosNote}, Android, Huawei` },
+  { label: 'Languages', value: 'English, Arabic, Malay, Urdu' },
+  { label: 'Licence', value: 'GPL-3.0' },
+  ...(version ? [{ label: 'Current version', value: version }] : []),
+  { label: 'App Store ID', value: String(release.trackId), href: appStore },
+  { label: 'Google Play ID', value: 'dev.nedaa.android', href: release.androidUrl },
+  { label: 'AppGallery ID', value: 'C114573733', href: release.huaweiUrl },
+  { label: 'Source code', value: `github.com/${gh.fullName}`, href: repo },
+];
+
+const questions: AboutQuestion[] = [
+  {
+    id: 'what',
+    q: 'What is Nedaa?',
+    a: [
+      'Nedaa is a free, open-source app that shows the five daily prayer times for where you are and plays the athan when each one comes in. It also has a Fajr alarm, a Quran reader, daily athkar and a Qibla compass.',
+      'The name is the Arabic word نِداء, which means "call".',
+    ],
+  },
+  {
+    id: 'features',
+    q: 'What can Nedaa do?',
+    a: [],
+    list: [
+      'Prayer times from 23 calculation methods, kept on your phone so they work offline.',
+      'The athan at each prayer, a reminder before it and an iqama reminder.',
+      "A Fajr alarm set through the phone's own alarm system. On iPhone it needs iOS 26.1 or later.",
+      'The Madinah Mushaf page for page, with recitation audio and a highlight that follows the reciter.',
+      'Morning and evening athkar with audio, and room for your own.',
+      'A Qibla compass, a Hijri calendar with a date converter, a Qada tracker for missed fasts and an Umrah guide.',
+      'Home screen and lock screen widgets, with suhoor and iftar widgets in Ramadan.',
+    ],
+    links: [
+      { href: path('/docs/prayer-times'), label: t('home.times.link') },
+      { href: path('/docs/prayer-alarm'), label: t('home.alarm.link') },
+      { href: path('/docs/quran-reader'), label: t('home.quran.link') },
+      { href: path('/docs/athkar'), label: t('home.athkar.link') },
+    ],
+  },
+  {
+    id: 'cost',
+    q: 'Is Nedaa free?',
+    a: [
+      'Yes. Nedaa is free, with no ads, no subscription and no in-app purchases.',
+      'On 2 January 2027 its App Store page showed the price as Free and listed no in-app purchases. Its Google Play page carried neither the "Contains ads" label nor the "In-app purchases" label.',
+    ],
+  },
+  {
+    id: 'open-source',
+    q: 'Is Nedaa open source?',
+    a: [
+      "Yes. The app's code is public on GitHub under the GPL-3.0 licence, so you can read it, build it yourself or send a fix.",
+    ],
+    links: [
+      { href: repo, label: `github.com/${gh.fullName}` },
+      { href: `${repo}/blob/${gh.branch}/.github/CONTRIBUTING.md`, label: t('os.contrib') },
+      { href: path('/open'), label: t('nav.open') },
+    ],
+  },
+  {
+    id: 'privacy',
+    q: 'Does Nedaa show ads or track you?',
+    a: [
+      'No. Nedaa has no ads, no account and no tracking, and it does not collect personal data.',
+      'Exodus Privacy scanned version 3.0.1 of the Android app on 1 January 2027 and found no known trackers. The privacy policy lists each request the app sends, including the approximate location it uses to get your prayer times.',
+    ],
+    links: [
+      { href: path('/privacy'), label: 'Privacy policy' },
+      { href: path('/privacy-stance'), label: t('nav.stance') },
+      { href: exodus, label: 'Exodus Privacy report' },
+    ],
+  },
+  {
+    id: 'devices',
+    q: 'Which phones and languages does Nedaa support?',
+    a: [
+      `Nedaa runs on iPhone and iPad${iosNeeds}, on Android phones and tablets, and on Huawei devices that have no Google services.`,
+      'The app comes in English, Arabic, Malay and Urdu.',
+    ],
+  },
+  {
+    id: 'download',
+    q: 'Where can you download Nedaa?',
+    a: [
+      `Nedaa is in the App Store, on Google Play and in Huawei AppGallery.${latest}`,
+    ],
+    links: [
+      { href: appStore, label: 'App Store' },
+      { href: release.androidUrl, label: 'Google Play' },
+      { href: release.huaweiUrl, label: 'Huawei AppGallery' },
+      { href: path('/download'), label: 'What each version needs' },
+    ],
+  },
+  {
+    id: 'who',
+    q: 'Who makes Nedaa?',
+    a: [
+      'The nedaa-app organisation on GitHub develops Nedaa in the open, and volunteers translate it on Crowdin.',
+      "The first version's repository dates from February 2022, and the current app is a rewrite that began in January 2025.",
+    ],
+    links: [
+      { href: 'https://github.com/nedaa-app', label: 'github.com/nedaa-app' },
+      { href: `${path('/')}#translate`, label: t('langs.title') },
+    ],
+  },
+  {
+    id: 'help',
+    q: 'How do you get help or report a problem?',
+    a: ['Write to support by email, or open an issue on GitHub. Both links are on the support page.'],
+    links: [
+      { href: path('/support'), label: t('nav.support') },
+      { href: `${repo}/issues`, label: 'GitHub Issues' },
+    ],
+  },
+];
+---
+
+<AboutArticle
+  title="About Nedaa — The free, open-source prayer times app"
+  description="Facts about Nedaa, the free and open-source prayer times app: what it does, what it costs, which phones it runs on, who makes it and how it treats your data."
+  heading="About Nedaa"
+  lead="Nedaa is a free, open-source prayer times app for iPhone, Android and Huawei, with no ads, no account and no tracking. The facts about it are below, in short answers."
+  factsTitle="Nedaa at a glance"
+  facts={facts}
+  questions={questions}
+  updated={UPDATED}
+/>
