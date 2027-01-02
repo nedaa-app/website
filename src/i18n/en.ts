@@ -146,7 +146,7 @@ export default {
     "Nedaa is a free prayer times app for iPhone, Android and Huawei. Pick your platform. We treat all three as first-class, including Huawei devices that can’t use Google Services.",
   "dl.ios.name": "App Store",
   "dl.ios.cta": "Download on the App Store",
-  "dl.ios.req": "iPhone, iPad",
+  "dl.ios.req": "iPhone, iPad · iOS {version}+",
   "dl.ios.b1": "Real AlarmKit Fajr alarm",
   "dl.ios.b2": "Lock-screen widgets",
   "dl.ios.b3": "Ramadan Suhoor / Iftar widgets",

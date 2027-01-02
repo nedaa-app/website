@@ -135,7 +135,8 @@ export default {
     "نِداء آئی فون، اینڈرائیڈ اور ہواوے کے لیے نماز کے اوقات کی مفت ایپ ہے۔ اپنا پلیٹ فارم چنیں۔ ہمارے لیے تینوں برابر ہیں، ان Huawei فونز سمیت جن پر Google سروسز نہیں چلتیں۔",
   "dl.ios.name": "App Store",
   "dl.ios.cta": "App Store سے ڈاؤن لوڈ کریں",
-  "dl.ios.req": "iPhone، iPad",
+  // A left-to-right mark keeps the plus after the number on this RTL page.
+  "dl.ios.req": "iPhone، iPad · iOS {version}+\u200e",
   "dl.ios.b1": "AlarmKit کے ساتھ فجر کا اصلی الارم",
   "dl.ios.b2": "لاک اسکرین ویجٹس",
   "dl.ios.b3": "رمضان کے لیے سحری اور افطار کے ویجٹس",

@@ -16,7 +16,7 @@ const stores = [
     cta: t('dl.ios.cta'),
     href: release.iosUrl,
     badge: storeBadge('ios', lang),
-    req: `${t('dl.ios.req')} · iOS ${release.minimumOsVersion}+`,
+    req: t('dl.ios.req').replace('{version}', release.minimumOsVersion),
     bullets: [t('dl.ios.b1'), t('dl.ios.b2'), t('dl.ios.b3')],
   },
   {

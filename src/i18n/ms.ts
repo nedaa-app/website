@@ -137,7 +137,7 @@ export default {
     "Nedaa ialah aplikasi waktu solat percuma untuk iPhone, Android dan Huawei. Pilih platform anda. Ketiga-tiganya kami layan sama rata, termasuk peranti Huawei yang tidak dapat menggunakan Perkhidmatan Google.",
   "dl.ios.name": "App Store",
   "dl.ios.cta": "Muat turun di App Store",
-  "dl.ios.req": "iPhone, iPad",
+  "dl.ios.req": "iPhone, iPad · iOS {version}+",
   "dl.ios.b1": "Penggera Subuh sebenar dengan AlarmKit",
   "dl.ios.b2": "Widget skrin kunci",
   "dl.ios.b3": "Widget sahur dan berbuka puasa untuk Ramadan",
